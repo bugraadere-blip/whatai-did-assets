@@ -1,0 +1,22 @@
+{
+  "handle": "whatai.did",
+  "series": "What AI did today",
+  "slides": [
+    {"kind": "cover", "kicker": "Canva x AI agents", "title": "Your next post might be designed *in a chat window.*", "sub": "Canva just opened its design tools to AI agents. Here's what changes for designers and marketers."},
+    {"kind": "point", "label": "What happened", "title": "Canva's MCP server is now *generally available.*", "body": "Assistants like **ChatGPT, Claude and Gemini** can create editable Canva designs, images and short videos, using your brand colors and fonts, right inside the chat.\n\nNew REST APIs give developers the same tools."},
+    {"kind": "stat", "label": "In numbers", "value": "~500K", "title": "people signed up to Canva *through AI assistants* since October.", "body": "MCP usage grew 93% in a single month."},
+    {"kind": "take", "label": "Designer's take", "title": "The canvas is no longer the starting point. *The brief is.*", "body": "First drafts will come from prompts. Your value moves to brand systems, taste and the final 20%."},
+    {"kind": "take", "label": "Marketer's take", "title": "On-brand variants just got *a lot cheaper.*", "body": "Resizes, background removal and exports can now run as automated workflows, without anyone signed in."},
+    {"kind": "steps", "label": "Try this today", "title": "Test it in 3 minutes", "items": ["Connect **Canva** in your AI assistant's connectors.", "Ask: \"Make a 4:5 Instagram post for our launch, using my brand kit.\"", "Open the **editable draft** and refine it like any Canva file."]},
+    {"kind": "cta", "source": "Source: Canva, via Dataconomy, Nov 25 2026"}
+  ],
+  "story": {"kicker": "Canva x AI agents", "title": "Canva is now the *design layer* inside your AI chat.", "sub": "What it means for designers and marketers, in 7 slides."},
+  "reel": {"scenes": [
+    {"kicker": "AI news, Dec 2", "text": "Canva just opened its *design* *tools* to AI agents.", "dur": 3.2, "size": 104},
+    {"text": "Ask ChatGPT, Claude or Gemini for a post...", "dur": 2.6, "size": 96},
+    {"text": "...and get an *editable* Canva design. On brand.", "dur": 2.8, "size": 96},
+    {"kicker": "In one month", "text": "MCP usage *+93%*", "dur": 2.4, "size": 150},
+    {"text": "The brief is the new *canvas.*", "sub": "Follow for AI news that matters to designers and marketers.", "dur": 3.4, "size": 120}
+  ]},
+  "caption": "Canva just became the design layer inside your AI assistant. 🎨🤖\n\nIts MCP server is now generally available: ChatGPT, Claude and Gemini can create editable Canva designs, images and short videos with your brand colors and fonts, without leaving the chat.\n\n📈 ~500K sign-ups through AI assistants since October\n📈 MCP usage +93% in one month\n\nFor designers: the brief is the new canvas.\nFor marketers: on-brand variants at scale, automated.\n\nWould you hand your first drafts to an AI agent? 👇\n\nSource: Canva, via Dataconomy (Nov 25, 2026)\n\n#AIdesign #Canva #UXdesign #UIdesign #designtools #AInews #marketingtips #generativeAI #productdesign #contentmarketing"
+}

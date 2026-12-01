@@ -220,6 +220,12 @@ def main(spec_path):
             f = out / f"slide-{i:02d}.png"
             shoot(pg, slide_html(s, i, len(slides), spec), f, W, H_POST)
             produced.append(f.name)
+        if slides:
+            # LinkedIn document carousel: one PDF page per slide
+            from PIL import Image as _Im
+            pages = [_Im.open(out / f"slide-{i:02d}.png").convert("RGB") for i in range(1, len(slides) + 1)]
+            pages[0].save(out / "carousel.pdf", save_all=True, append_images=pages[1:], resolution=150)
+            produced.append("carousel.pdf")
         if spec.get("story"):
             f = out / "story.png"
             shoot(pg, story_html(spec), f, W, H_STORY)

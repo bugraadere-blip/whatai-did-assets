@@ -93,6 +93,16 @@ def slide_html(s, n, total, spec):
         inner = kick("By the numbers") + box(f"""<div style="font-size:260px;line-height:0.9;color:var(--coral);text-shadow:0 0 60px rgba(255,90,79,.35)" class="title">{html.escape(s['value'])}</div>
 <div style="font-size:66px;max-height:330px" data-max="330" class="title">{md(s['title'])}</div>
 <div style="max-height:160px" data-max="160" class="body">{md(s.get('body',''))}</div>""")
+    elif k == "deal":
+        inner = f"""
+<div style="{pad}top:200px;display:flex;justify-content:space-between;align-items:center"><div class="mono kicker">{html.escape(s.get('label','Deal alert'))}</div>
+<div class="mono" style="font-size:24px;color:var(--bg);background:var(--coral);padding:10px 20px;border-radius:8px">Ends {html.escape(s['ends'])}</div></div>
+{box(f"""<div style="font-family:Grotesk;font-weight:700;font-size:64px;letter-spacing:-0.02em">{md(s['product'])}</div>
+<div style="font-family:Grotesk;font-weight:700;font-size:300px;line-height:0.85;color:var(--coral);text-shadow:0 0 70px rgba(255,90,79,.35)">{html.escape(s['discount'])}</div>
+<div style="display:flex;align-items:baseline;gap:32px"><div style="font-family:Grotesk;font-weight:700;font-size:96px">{html.escape(s['price'])}</div>
+<div style="font-family:Grotesk;font-size:56px;color:var(--muted);text-decoration:line-through">{html.escape(s.get('was',''))}</div></div>
+<div class="body" style="max-height:220px" data-max="220">{md(s.get('body',''))}</div>
+<div class="mono" style="font-size:22px;color:var(--muted)">{html.escape(s.get('fine',''))}</div>""")}"""
     elif k == "cta":
         inner = f"""
 <div style="position:absolute;left:0;right:0;top:250px;display:flex;justify-content:center">{logo(220,'x')}</div>
@@ -107,6 +117,8 @@ def slide_html(s, n, total, spec):
 
 def story_html(spec):
     st, handle = spec["story"], spec.get("handle", "whatai.did")
+    if st.get("kind") == "deal":
+        return deal_story_html(st, handle)
     pad = "position:absolute;left:90px;right:90px;"
     inner = f"""<div class="frame">
 <div class="topbar" style="top:150px;left:90px;right:90px"><div class="handle">{logo(44,'t')} @{handle}</div>
@@ -117,6 +129,25 @@ def story_html(spec):
 <div style="max-height:240px;font-size:46px" data-max="240" class="body">{md(st.get('sub',''))}</div></div>
 <div style="{pad}bottom:230px;display:flex;justify-content:center"><div class="mono" style="font-size:30px;padding:24px 44px;border:2px solid var(--coral);border-radius:999px">Full breakdown on our feed &uarr;</div></div>
 <div style="position:absolute;right:-60px;top:330px;opacity:0.08">{logo(560,'c')}</div>
+</div>"""
+    return page(inner, W, H_STORY)
+
+
+def deal_story_html(st, handle):
+    pad = "position:absolute;left:90px;right:90px;"
+    inner = f"""<div class="frame">
+<div class="topbar" style="top:150px;left:90px;right:90px"><div class="handle">{logo(44,'t')} @{handle}</div>
+<div class="mono" style="font-size:24px;color:var(--bg);background:var(--coral);padding:12px 22px;border-radius:8px">Ends {html.escape(st['ends'])}</div></div>
+<div style="{pad}top:400px;bottom:330px;display:flex;flex-direction:column;justify-content:center;gap:56px">
+<div class="mono kicker">{html.escape(st.get('label','Deal alert'))}</div>
+<div style="font-family:Grotesk;font-weight:700;font-size:76px;letter-spacing:-0.02em;line-height:1.05">{md(st['product'])}</div>
+<div style="font-family:Grotesk;font-weight:700;font-size:360px;line-height:0.85;color:var(--coral);text-shadow:0 0 80px rgba(255,90,79,.4)">{html.escape(st['discount'])}</div>
+<div style="display:flex;align-items:baseline;gap:36px"><div style="font-family:Grotesk;font-weight:700;font-size:110px">{html.escape(st['price'])}</div>
+<div style="font-family:Grotesk;font-size:64px;color:var(--muted);text-decoration:line-through">{html.escape(st.get('was',''))}</div></div>
+<div class="body" style="font-size:44px">{md(st.get('body',''))}</div>
+<div class="mono" style="font-size:24px;color:var(--muted)">{html.escape(st.get('fine',''))}</div></div>
+<div style="{pad}bottom:200px;display:flex;justify-content:center"><div class="mono" style="font-size:30px;padding:24px 44px;border:2px solid var(--coral);border-radius:999px">Follow for daily AI deals &amp; news</div></div>
+<div style="position:absolute;right:-80px;top:300px;opacity:0.07">{logo(600,'c')}</div>
 </div>"""
     return page(inner, W, H_STORY)
 

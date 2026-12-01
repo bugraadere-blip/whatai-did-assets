@@ -1,5 +1,40 @@
 {
   "handle": "whatai.did",
   "series": "Deal alert",
-  "story": {"kind": "deal", "label": "Deal alert", "ends": "Dec 6", "product": "Adobe Creative Cloud Pro", "discount": "-57%", "price": "$29.99/mo", "was": "$69.99", "body": "All Creative Cloud apps + Firefly AI.\nStudents & teachers: **$15.99/mo (-77%)**.", "fine": "First year, annual plan billed monthly. New subscribers. US pricing."}
+  "story": {
+    "kind": "deal",
+    "label": "Deal alert",
+    "ends": "Dec 6",
+    "product": "Adobe Creative Cloud Pro",
+    "discount": "-57%",
+    "price": "$29.99/mo",
+    "was": "$69.99",
+    "body": "All Creative Cloud apps + Firefly AI.\nStudents & teachers: **$15.99/mo (-77%)**.",
+    "fine": "First year, annual plan billed monthly. New subscribers. US pricing."
+  },
+  "slides": [
+    {
+      "kind": "deal",
+      "label": "Deal of the day",
+      "ends": "Dec 6",
+      "product": "Adobe Creative Cloud Pro",
+      "discount": "-57%",
+      "price": "$29.99/mo",
+      "was": "$69.99",
+      "body": "All Creative Cloud apps, including **Photoshop, Illustrator, Premiere** and **Firefly** AI.",
+      "fine": "First year, annual plan billed monthly. New subscribers. US pricing."
+    },
+    {
+      "kind": "point",
+      "label": "Who should grab it",
+      "title": "Worth it if you use *2+ Adobe apps.*",
+      "body": "**Students & teachers:** the same plan is $15.99/mo (-77%).\n\n**One-app users:** compare with the single-app plan first. The full bundle can cost more in year one.\n\n**Already subscribed?** This offer is for new customers only."
+    },
+    {
+      "kind": "cta",
+      "title": "Never miss an *AI deal.*",
+      "body": "Tool deals for designers and marketers,\nevery other day.",
+      "source": "Sources: Adobe plans page via Creative Bloq, TechRadar, We and the Color"
+    }
+  ]
 }

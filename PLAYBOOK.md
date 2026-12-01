@@ -1,0 +1,56 @@
+# whatai.did — daily production playbook
+
+Every scheduled run follows this file. Account: Instagram **@whatai.did** (English).
+Promise: *AI news that matters to designers and marketers*, every morning and evening.
+
+## Fixed IDs
+- Buffer organization: `6ac6479e28d85680ea08ce93`
+- Buffer channel (@whatai.did, Instagram Business): `6b0f41a48541f09ecb109247`
+  Never post to any other channel (e.g. design_selected).
+- Repo: `bugraadere-blip/whatai-did-assets` (public). Clone to `/home/claude/whatai-did-assets`.
+- Timezone: Europe/Istanbul (+03:00).
+
+## Mode
+Read `config.json`. `"mode": "draft"` → create Buffer posts with `saveToDraft: true` (the owner approves them in Buffer).
+`"mode": "auto"` → create them scheduled (`saveToDraft` false). Always `mode: customScheduled` with an explicit `dueAt`.
+
+## Slots
+| Slot | Run | Publishes | Format | Angle |
+|---|---|---|---|---|
+| am | ~06:40 | 08:00 post, 08:05 story | Carousel 6-8 slides | Design-led: tools, UI/UX, product design |
+| pm | ~16:40 | 18:00 post, 18:05 story | Reel 12-16 s (Mon/Wed/Thu/Sat), carousel other days | Marketing-led: ads, growth, search, content |
+| pm Friday | | | Carousel "Week in AI design & marketing" (5 stories, 1 per slide) | Recap |
+
+## 1. Find the story
+1. Search the web for the last 24-36 h: Figma, Adobe (Firefly, Express, GenStudio), Canva, Framer, Webflow, Google (Gemini, Ads, Search), Meta (Advantage+, Llama), OpenAI, Anthropic, Midjourney, Runway, ElevenLabs, TikTok/Instagram features, plus TLDR Design, The Rundown, Product Hunt.
+2. Read `posts/log.json`; never repeat a story already covered.
+3. Pick ONE story that passes at least one: changes a design/marketing tool; something the reader can try today; a big model/company move that shifts the industry.
+4. Open the source page (WebFetch). Every number and claim must come from it. No rumors. If nothing solid, use a "Try this" tutorial on a recent feature instead.
+
+## 2. Write the spec
+Create `posts/YYYY-MM-DD-{am|pm}/spec.json` (see `posts/2026-12-02-am/spec.json` and `-pm/spec.json` as the reference examples).
+- Slide kinds: `cover`, `point`, `stat`, `take`, `steps`, `cta`. Markup: `*coral*`, `_cyan_`, `**bold**`.
+- Carousel shape: cover (hook) → what happened → stat (if a real number exists) → designer's take and/or marketer's take → try this (3 concrete steps) → cta (with `source`).
+- Cover hook: max ~10 words, concrete, curiosity or consequence. No "revolutionary", no hype.
+- Reel: 5 scenes, ~14 s, one idea per scene, first scene is the hook (≤ 8 words), a number scene, last scene a question or takeaway. In reels, markup goes per word: `*two* *words*`.
+- `story`: kicker, title (≤ 10 words), sub.
+- Caption: hook line + 2-4 short lines/bullets + a question to drive comments + `Source: X (date)` + 8-10 hashtags (mix: #AIdesign #UXdesign #UIdesign #AInews #generativeAI #marketingtips #digitalmarketing + 2-3 topic tags).
+
+## 3. Render and check
+`python3 engine/render.py posts/<dir>/spec.json` → slide-XX.png (1080x1350), story.png (1080x1920), reel.mp4 + reel-cover.jpg.
+Then LOOK at every output (make a contact sheet with PIL and Read it; for reels sample 4-5 frames with ffmpeg). Fix overflow, awkward line breaks, typos, empty-looking slides; re-render.
+
+## 4. Publish files
+Append to `posts/log.json`: `{"date","slot","title","source_url","format"}`. Commit and push to `main` (`git -c push.negotiate=true push`). Note the commit SHA.
+URLs, pinned to that SHA:
+- images: `https://raw.githubusercontent.com/bugraadere-blip/whatai-did-assets/<sha>/posts/<dir>/<file>`
+- videos: `https://cdn.jsdelivr.net/gh/bugraadere-blip/whatai-did-assets@<sha>/posts/<dir>/reel.mp4`
+
+## 5. Schedule in Buffer (create_post)
+- Carousel: images in order, each with altText; `metadata.instagram = {type: "post", shouldShareToFeed: true}`; text = caption; dueAt 08:00 or 18:00.
+- Reel: one video asset (`thumbnailOffset` ≈ 1200), `{type: "reel", shouldShareToFeed: true}`.
+- Story: story.png, `{type: "story", shouldShareToFeed: false}`, dueAt 5 minutes after the post.
+- `schedulingType: "automatic"`. If the slot time has already passed, use the next free 30-minute mark.
+
+## 6. Report
+End with a short summary (Turkish): story chosen, source, format, Buffer status (draft/scheduled), anything that failed.

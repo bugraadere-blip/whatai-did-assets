@@ -17,7 +17,7 @@ Read `config.json`. `"mode": "draft"` → create Buffer posts with `saveToDraft:
 ## Slots
 | Slot | Run | Publishes | Format | Angle |
 |---|---|---|---|---|
-| am | ~06:40 | 08:00 post, 08:05 story | Carousel 6-8 slides | Design-led: tools, UI/UX, product design |
+| am | ~06:40 | 08:00 post, 08:05 story (+ every other day: 12:30 deal post, 12:35 deal story) | Carousel 6-8 slides | Design-led: tools, UI/UX, product design |
 | pm | ~16:40 | 18:00 post, 18:05 story | Reel 12-16 s (Mon/Wed/Thu/Sat), carousel other days | Marketing-led: ads, growth, search, content |
 | pm Friday | | | Carousel "Week in AI design & marketing" (5 stories, 1 per slide) | Recap |
 
@@ -26,10 +26,13 @@ Besides the main post, the **am** run also looks for ONE live deal on a tool des
 (Adobe, Figma, Canva, Framer, Webflow, Midjourney, Runway, ElevenLabs, Notion, Jasper, Semrush, Buffer, Later, CapCut, Envato, Creative Market, UI kits, courses).
 - Verify on the vendor's own page or 2+ deal sites that agree: discount, price, old price, end date, who qualifies.
 - Skip if it ends in < 24 h, needs a code you can't confirm, or was posted already (check `posts/log.json`, slot "deal").
-- Render a `story` with `"kind": "deal"` (fields: label, ends, product, discount, price, was, body, fine) into `posts/YYYY-MM-DD-deal/`.
-- Schedule it at **12:30** as a story with `metadata.instagram.link` = the vendor's official pricing page (never an affiliate link unless config.json lists one).
-- On the deal's last day, a second "Last chance" story at 12:30 is allowed.
-- No deal found → skip silently. Max one deal story per day.
+- **Cadence: every other day.** Make a deal post only if the latest entry with slot "deal" in `posts/log.json` is 2 or more days old. Otherwise skip the deals step.
+- Format = third feed post of the day, in `posts/YYYY-MM-DD-deal/` (reference: `posts/2026-12-02-deal/spec.json`):
+  - carousel: 1-3 `deal` slides (fields: label, ends, product, discount, price, was, body, fine) → a `point` slide "Who should grab it" (who benefits, who should skip, eligibility) → `cta` ("Never miss an *AI deal.*", sources).
+  - `story` with `"kind": "deal"` for the strongest deal.
+- Schedule the carousel at **12:30** and the story at **12:35** with `metadata.instagram.link` = the vendor's official pricing page (never an affiliate link unless config.json lists one).
+- Caption: deal + price + who qualifies + end date + "Tag a designer who needs this 👇" + sources + hashtags.
+- No verified deal found → skip and try again the next day.
 
 ### Special-days calendar (plan deals + themed posts around these)
 | When | Moment | Content idea |

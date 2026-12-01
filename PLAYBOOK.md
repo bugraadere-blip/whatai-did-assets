@@ -93,5 +93,15 @@ URLs, pinned to that SHA:
 - Story: story.png, `{type: "story", shouldShareToFeed: false}`, dueAt 5 minutes after the post.
 - `schedulingType: "automatic"`. If the slot time has already passed, use the next free 30-minute mark.
 
+## 5b. LinkedIn (same slots, same content, LinkedIn-native copy)
+Channel: LinkedIn **Page** "What AI Did" — Buffer channel `6b0f4d278541f09ecb115df2`. Never post to any personal LinkedIn profile.
+- Carousel → `carousel.pdf` (render.py makes it) as a `document` asset: url = jsDelivr URL of the PDF (pinned SHA), title = the hook, thumbnailUrl = raw URL of slide-01.png. Same dueAt as the Instagram post.
+- Reel → the same reel.mp4 as a `video` asset (jsDelivr URL), same dueAt.
+- Deal post → its carousel.pdf as a document, 12:30.
+- No stories on LinkedIn.
+- Copy: rewrite for LinkedIn, do not paste the Instagram caption. First line ≤ 140 chars that works before "see more"; short paragraphs; "What it means" bullets for designers/marketers; end with a question; `Source: X (date)`; 3-5 hashtags only; no emoji walls.
+- LinkedIn post count does not change the cadence: Instagram + LinkedIn go out at the same times.
+- Buffer free plan holds at most 10 scheduled posts at once: schedule only today's slots.
+
 ## 6. Report
 End with a short summary (Turkish): story chosen, source, format, Buffer status (draft/scheduled), anything that failed.

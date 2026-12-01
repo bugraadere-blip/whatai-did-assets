@@ -52,6 +52,16 @@ Besides the main post, the **am** run also looks for ONE live deal on a tool des
 - Never fake urgency, never invent numbers, always state the source.
 - Sponsored content (later): label it with Instagram's Paid partnership tool and #ad.
 
+## Skills to use (when they are listed in the session)
+Load each with the Skill tool at the step where it helps; if a skill is not available, continue without it.
+- Writing the cover / first reel scene: `social-media-skills:hook-writer`
+- Carousel structure: `social-media-skills:carousel-writer`; reel script: `social-media-skills:reels-script`
+- Caption: `social-media-skills:caption-writer` + `social-media-skills:instagram-seo` (keyword-first first line, 3-5 topic hashtags + niche tags)
+- Fact-checking numbers before publishing: `social-media-skills:content-research-and-sourcing`
+- Deal posts and special days: `social-media-skills:seasonal-and-moment-marketing`
+- Weekly report: `social-media-skills:analytics-and-reporting`, `marketing:performance-report`; Instagram data via `supermetrics-marketing:instagram` (follower growth, demographics, best time to post, competitor benchmarks on the accounts in the strategy doc) once Supermetrics is connected.
+The skills inform the writing; the output format is still the spec.json + render engine described below.
+
 ## 1. Find the story
 1. Search the web for the last 24-36 h: Figma, Adobe (Firefly, Express, GenStudio), Canva, Framer, Webflow, Google (Gemini, Ads, Search), Meta (Advantage+, Llama), OpenAI, Anthropic, Midjourney, Runway, ElevenLabs, TikTok/Instagram features, plus TLDR Design, The Rundown, Product Hunt.
 2. Read `posts/log.json`; never repeat a story already covered.

@@ -21,6 +21,34 @@ Read `config.json`. `"mode": "draft"` → create Buffer posts with `saveToDraft:
 | pm | ~16:40 | 18:00 post, 18:05 story | Reel 12-16 s (Mon/Wed/Thu/Sat), carousel other days | Marketing-led: ads, growth, search, content |
 | pm Friday | | | Carousel "Week in AI design & marketing" (5 stories, 1 per slide) | Recap |
 
+## Deals pillar (every am run)
+Besides the main post, the **am** run also looks for ONE live deal on a tool designers/marketers use
+(Adobe, Figma, Canva, Framer, Webflow, Midjourney, Runway, ElevenLabs, Notion, Jasper, Semrush, Buffer, Later, CapCut, Envato, Creative Market, UI kits, courses).
+- Verify on the vendor's own page or 2+ deal sites that agree: discount, price, old price, end date, who qualifies.
+- Skip if it ends in < 24 h, needs a code you can't confirm, or was posted already (check `posts/log.json`, slot "deal").
+- Render a `story` with `"kind": "deal"` (fields: label, ends, product, discount, price, was, body, fine) into `posts/YYYY-MM-DD-deal/`.
+- Schedule it at **12:30** as a story with `metadata.instagram.link` = the vendor's official pricing page (never an affiliate link unless config.json lists one).
+- On the deal's last day, a second "Last chance" story at 12:30 is allowed.
+- No deal found → skip silently. Max one deal story per day.
+
+### Special-days calendar (plan deals + themed posts around these)
+| When | Moment | Content idea |
+|---|---|---|
+| Late Nov – early Dec | Black Friday / Cyber Monday | Deal roundups, "best AI design deals" carousel |
+| Dec 10-31 | Year-end | "Top 10 AI design launches of the year", "Tools worth paying for in 2027" |
+| Jan 1-15 | New year / new stack | "Build your 2027 AI design stack" carousel, annual-plan deals |
+| Feb 14 | Valentine's | "Tools designers love" playful carousel |
+| Mar-Jun | Adobe Summit, Google I/O, Figma Config, Apple WWDC, Cannes Lions | Same-day recap carousel + reel |
+| Aug-Sep | Back to school | Student discounts (Adobe, Figma Education, Notion, Canva Education) |
+| Oct-Nov | Adobe MAX, OpenAI DevDay, Product Hunt Golden Kitty | Launch recaps |
+
+## Growth rules (apply to every post)
+- Cover/first scene must create curiosity or a consequence in ≤ 10 words. Specific numbers beat adjectives.
+- Every carousel ends with a save prompt; every caption ends with ONE question to drive comments.
+- Name the brand in the caption (e.g. "Canva", "Figma") so the post is discoverable via search.
+- Never fake urgency, never invent numbers, always state the source.
+- Sponsored content (later): label it with Instagram's Paid partnership tool and #ad.
+
 ## 1. Find the story
 1. Search the web for the last 24-36 h: Figma, Adobe (Firefly, Express, GenStudio), Canva, Framer, Webflow, Google (Gemini, Ads, Search), Meta (Advantage+, Llama), OpenAI, Anthropic, Midjourney, Runway, ElevenLabs, TikTok/Instagram features, plus TLDR Design, The Rundown, Product Hunt.
 2. Read `posts/log.json`; never repeat a story already covered.

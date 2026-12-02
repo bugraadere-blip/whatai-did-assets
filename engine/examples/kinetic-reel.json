@@ -1,0 +1,12 @@
+{
+  "handle": "whatai.did",
+  "series": "Designer's take",
+  "reel": {"scenes": [
+    {"type": "hook", "kicker": "AI news, Dec 2", "text": "Your next post\nis designed\nin a *chat.*"},
+    {"type": "words", "text": "Canva's MCP server is now **live** for _ChatGPT,_ _Claude_ and _Gemini._"},
+    {"type": "stat", "kicker": "Since October", "value": "500K", "label": "sign-ups through AI assistants"},
+    {"type": "stat", "kicker": "In one month", "value": "+93%", "label": "MCP usage growth"},
+    {"type": "list", "title": "What it *means*", "items": ["Designers: the brief is the new canvas", "Marketers: on-brand variants at scale", "Value shifts to taste + brand systems"]},
+    {"type": "cta", "text": "Would you hand *first* *drafts* to an AI?", "button": "Follow @whatai.did"}
+  ]}
+}

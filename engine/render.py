@@ -10,6 +10,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from sound import soundtrack
+import kinetic
 
 ENGINE = Path(__file__).resolve().parent
 W, H_POST, H_STORY = 1080, 1350, 1920
@@ -231,27 +232,33 @@ def main(spec_path):
             shoot(pg, story_html(spec), f, W, H_STORY)
             produced.append(f.name)
         if spec.get("reel"):
-            doc, total = reel_html(spec)
+            classic = spec["reel"].get("style") == "classic"
+            if classic:
+                doc, total = reel_html(spec)
+                cuts, acc = [], 0
+                for sc in spec["reel"]["scenes"][:-1]:
+                    acc += sc["dur"]; cuts.append(acc)
+                hits, booms, cover_t, bpm = [], [], 1.2, 96
+            else:
+                bpm = 118
+                doc, total, cuts, hits, booms, cover_t = kinetic.reel_html(spec, page, logo, W, H_STORY, bpm)
             tmp = ENGINE / "_tmp.html"; tmp.write_text(doc)
             pg.set_viewport_size({"width": W, "height": H_STORY})
-            pg.goto(tmp.as_uri()); pg.wait_for_selector("body[data-ready='1']")
+            pg.goto(tmp.as_uri()); pg.wait_for_selector("body[data-ready='1']", timeout=20000)
             frames = Path(tempfile.mkdtemp())
             n = int(total * FPS)
             for fi in range(n):
                 pg.evaluate(f"render({fi / FPS})")
                 pg.screenshot(path=str(frames / f"f{fi:05d}.jpg"), type="jpeg", quality=92)
             mp4 = out / "reel.mp4"
-            cuts, acc = [], 0
-            for sc in spec["reel"]["scenes"][:-1]:
-                acc += sc["dur"]; cuts.append(acc)
             wav = frames / "audio.wav"
-            soundtrack(wav, total, cuts, seed=len(spec_path.parent.name))
+            soundtrack(wav, total, cuts, bpm=bpm, seed=len(spec_path.parent.name), hits=hits, booms=booms)
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(frames / "f%05d.jpg"),
                             "-i", str(wav),
                             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                             "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(mp4)], check=True)
-            # cover frame for the reel thumbnail
-            shutil.copy(frames / f"f{min(n - 1, int(1.2 * FPS)):05d}.jpg", out / "reel-cover.jpg")
+            # cover frame for the reel thumbnail: the hook, fully on screen
+            shutil.copy(frames / f"f{min(n - 1, int(cover_t * FPS)):05d}.jpg", out / "reel-cover.jpg")
             shutil.rmtree(frames)
             produced += ["reel.mp4", "reel-cover.jpg"]
         browser.close()

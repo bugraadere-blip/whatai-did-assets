@@ -9,7 +9,7 @@ def _note(f):
     return 440.0 * 2 ** ((f - 69) / 12)
 
 
-def soundtrack(path, total, cuts, bpm=96, seed=0):
+def soundtrack(path, total, cuts, bpm=96, seed=0, hits=(), booms=()):
     rng = np.random.default_rng(seed)
     n = int(total * SR)
     t = np.arange(n) / SR
@@ -53,6 +53,20 @@ def soundtrack(path, total, cuts, bpm=96, seed=0):
         noise = np.convolve(noise, np.ones(40) / 40, mode="same")
         env = np.sin(np.linspace(0, np.pi, w)) ** 2
         out[s:s + w] += noise * env * 0.5
+
+    # soft tick on every word pop, deep boom on stat reveals (kinetic reels)
+    tk = np.arange(int(0.06 * SR)) / SR
+    tick = np.sin(2 * np.pi * 1800 * tk) * np.exp(-tk * 70) * 0.06
+    for c in hits:
+        s = int(c * SR)
+        if 0 <= s < n:
+            e = min(n, s + len(tick)); out[s:e] += tick[: e - s]
+    bk = np.arange(int(0.8 * SR)) / SR
+    boom = np.sin(2 * np.pi * (40 + 120 * np.exp(-bk * 18)) * bk) * np.exp(-bk * 5) * 0.6
+    for c in booms:
+        s = int(c * SR)
+        if 0 <= s < n:
+            e = min(n, s + len(boom)); out[s:e] += boom[: e - s]
 
     # fade in/out, normalize
     fade = int(0.5 * SR)

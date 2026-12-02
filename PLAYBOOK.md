@@ -17,9 +17,14 @@ Read `config.json`. `"mode": "draft"` → create Buffer posts with `saveToDraft:
 ## Slots
 | Slot | Run | Publishes | Format | Angle |
 |---|---|---|---|---|
-| am | ~06:40 | 08:00 post, 08:05 story (+ every other day: 12:30 deal post, 12:35 deal story) | Carousel 6-8 slides | Design-led: tools, UI/UX, product design |
-| pm | ~16:40 | 18:00 post, 18:05 story | Reel 12-16 s (Mon/Wed/Thu/Sat), carousel other days | Marketing-led: ads, growth, search, content |
-| pm Friday | | | Carousel "Week in AI design & marketing" (5 stories, 1 per slide) | Recap |
+| am | ~06:40 | 08:00 post, 08:05 story (+ every other day: 12:30 deal post, 12:35 deal story) | **Kinetic reel** 15-22 s | Design-led: tools, UI/UX, product design |
+| pm | ~16:40 | 18:00 post, 18:05 story | **Kinetic reel** 15-22 s, every day | Marketing-led: ads, growth, search, content |
+| pm Friday | | | Carousel "Week in AI design & marketing" (5 stories, 1 per slide) | Recap (the only regular carousel besides deals) |
+
+## Format policy (owner request, 2026-12-02)
+The account is **reels-first and animation-heavy**: every am and pm main post is a kinetic-typography reel.
+Carousels are used only for the Friday recap and deal posts. Never fall back to a static carousel for am/pm
+just because it is easier; if a story has few facts, make a shorter reel (5 scenes) instead.
 
 ## Deals pillar (every am run)
 Besides the main post, the **am** run also looks for ONE live deal on a tool designers/marketers use
@@ -73,13 +78,19 @@ Create `posts/YYYY-MM-DD-{am|pm}/spec.json` (see `posts/2026-12-02-am/spec.json`
 - Slide kinds: `cover`, `point`, `stat`, `take`, `steps`, `cta`. Markup: `*coral*`, `_cyan_`, `**bold**`.
 - Carousel shape: cover (hook) → what happened → stat (if a real number exists) → designer's take and/or marketer's take → try this (3 concrete steps) → cta (with `source`).
 - Cover hook: max ~10 words, concrete, curiosity or consequence. No "revolutionary", no hype.
-- Reel: 5 scenes, ~14 s, one idea per scene, first scene is the hook (≤ 8 words), a number scene, last scene a question or takeaway. In reels, markup goes per word: `*two* *words*`.
+- Reel (kinetic, the default; reference: `engine/examples/kinetic-reel.json`, docs at the top of `engine/kinetic.py`):
+  5-7 scenes, 15-22 s total, one idea per scene. Scene types: `hook` → `words` → `stat` (one per real number; `value` like "+68%", "500K", "2x", counts up) → `list` (2-3 short items, ≤ 40 chars each) → `cta` (the comment question; `button` "Follow @whatai.did").
+  - Hook ≤ 8 words, use `\n` to control line breaks so each line is 1-3 words. Leave `dur` out: it is timed from the word count.
+  - Words pop in one by one, so keep `words` scenes ≤ 12 words. Markup per word: `*coral*`, `_cyan_`, `**boxed**` (max 1-2 highlights per scene).
+  - Every number shown on screen must be in the source; `stat` labels say what the number measures.
+  - The old static-card reel is still available with `"style": "classic"` in `reel`; do not use it for new posts.
 - `story`: kicker, title (≤ 10 words), sub.
 - Caption: hook line + 2-4 short lines/bullets + a question to drive comments + `Source: X (date)` + 8-10 hashtags (mix: #AIdesign #UXdesign #UIdesign #AInews #generativeAI #marketingtips #digitalmarketing + 2-3 topic tags).
 
 ## 3. Render and check
 `python3 engine/render.py posts/<dir>/spec.json` → slide-XX.png (1080x1350), story.png (1080x1920), reel.mp4 + reel-cover.jpg.
-Then LOOK at every output (make a contact sheet with PIL and Read it; for reels sample 4-5 frames with ffmpeg). Fix overflow, awkward line breaks, typos, empty-looking slides; re-render.
+Then LOOK at every output (make a contact sheet with PIL and Read it). For reels sample ~10 frames with ffmpeg, including the last 0.3 s of each scene (all words visible), and Read `reel-cover.jpg` (the fully built hook).
+Fix overflow, awkward line breaks, words cut at the edge, typos, empty-looking frames; re-render. A kinetic reel takes ~2 min to render.
 
 ## 4. Publish files
 Append to `posts/log.json`: `{"date","slot","title","source_url","format"}`. Commit and push to `main` (`git -c push.negotiate=true push`). Note the commit SHA.
@@ -95,8 +106,8 @@ URLs, pinned to that SHA:
 
 ## 5b. LinkedIn (same slots, same content, LinkedIn-native copy)
 Channel: LinkedIn **Page** "What AI Did" — Buffer channel `6b0f4d278541f09ecb115df2`. Never post to any personal LinkedIn profile.
+- Reel → the same reel.mp4 as a `video` asset (jsDelivr URL), same dueAt. This is now the normal am/pm case.
 - Carousel → `carousel.pdf` (render.py makes it) as a `document` asset: url = jsDelivr URL of the PDF (pinned SHA), title = the hook, thumbnailUrl = raw URL of slide-01.png. Same dueAt as the Instagram post.
-- Reel → the same reel.mp4 as a `video` asset (jsDelivr URL), same dueAt.
 - Deal post → its carousel.pdf as a document, 12:30.
 - No stories on LinkedIn.
 - Copy: rewrite for LinkedIn, do not paste the Instagram caption. First line ≤ 140 chars that works before "see more"; short paragraphs; "What it means" bullets for designers/marketers; end with a question; `Source: X (date)`; 3-5 hashtags only; no emoji walls.

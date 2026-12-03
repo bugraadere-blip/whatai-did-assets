@@ -1,0 +1,45 @@
+{
+ "handle": "whatai.did",
+ "series": "Designer's take",
+ "story": {
+  "kicker": "Instagram x AI labels",
+  "title": "Unlabeled AI photos now lose *new reach.*",
+  "sub": "New Reel: what designers need to label, and what they don't."
+ },
+ "reel": {
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "AI news, Dec 3",
+    "text": "Unlabeled AI photos\njust lost\n*new* *reach.*"
+   },
+   {
+    "type": "words",
+    "text": "Instagram now wants a label on **realistic** AI _images_ too."
+   },
+   {
+    "type": "words",
+    "text": "No label? *No* _recommendations_ to people who don't follow you."
+   },
+   {
+    "type": "words",
+    "text": "Keep repeating it and your *whole* *profile* loses recommendations."
+   },
+   {
+    "type": "list",
+    "title": "No label *needed*",
+    "items": [
+     "Minor AI retouching",
+     "Cartoons and animation",
+     "Clearly stylized digital art"
+    ]
+   },
+   {
+    "type": "cta",
+    "text": "Will you label your *AI* *visuals?*",
+    "button": "Follow @whatai.did"
+   }
+  ]
+ },
+ "caption": "Instagram AI labels: unlabeled realistic AI images now lose recommendations. 🏷️🤖\n\nInstagram has expanded its AI-label rule from realistic video and audio to photorealistic AI images. The test: if someone could reasonably mistake it for a real photo, video or audio recording, it needs a label.\n\n→ No label: the post isn't recommended to people who don't follow you\n→ Repeat it: your whole profile can drop out of recommendations\n→ No label needed: minor AI retouching, cartoons, animation, digital art\n→ Wrongly flagged? Add the label or request a review\n\nFor designers: a realistic product shot or a portrait of a person who doesn't exist counts.\n\nWill you label your AI visuals, or keep them clearly stylized? 👇\n\nSource: Instagram creators blog (Dec 2, 2026), via PiQ and pasqualepillitteri.it\n\n#AIdesign #Instagram #AIlabels #UXdesign #UIdesign #AInews #generativeAI #contentcreator #marketingtips #digitalmarketing"
+}

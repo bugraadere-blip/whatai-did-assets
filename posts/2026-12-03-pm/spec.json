@@ -1,0 +1,20 @@
+{
+ "handle": "whatai.did",
+ "series": "Marketer's take",
+ "story": {
+  "kicker": "Marketer's take",
+  "title": "Google now shows your *AI Overview clicks.*",
+  "sub": "New Reel: what Search Console's AI report adds."
+ },
+ "reel": {
+  "scenes": [
+   {"type": "hook", "kicker": "AI news, Dec 3", "text": "Google finally\nshows your\n*AI* *clicks.*"},
+   {"type": "words", "text": "Search Console now shows _clicks_ from **AI** **Overviews** and AI Mode."},
+   {"type": "stat", "kicker": "Google's own data", "value": "50%", "label": "of sites in AI features get a higher CTR there"},
+   {"type": "words", "text": "New _query_ _groups_ show your *AI* *impression* *share* by topic."},
+   {"type": "list", "title": "Try this *today*", "items": ["Open the generative AI report", "Compare AI CTR vs. overall CTR", "Note which pages earn AI clicks"]},
+   {"type": "cta", "text": "Are AI answers *sending* *you* *clicks?*", "button": "Follow @whatai.did"}
+  ]
+ },
+ "caption": "Google Search Console now shows clicks from AI Overviews and AI Mode. 📈🔎\n\nUntil now, Search Console's generative AI report only showed impressions. Now sites can see clicks and click-through rate from Search AI features, too.\n\n→ Google says 50% of sites with daily impressions in its AI features get a higher CTR there than from Search overall\n→ New query groups bundle searches into topics, with your AI impression share for each (rolling out over the coming weeks)\n→ Verified Instagram, TikTok, X and YouTube properties get AI reports with clicks, impressions and CTR\n\nFor marketers: you can finally measure whether AI answers send you traffic, instead of guessing.\n\nAre AI answers sending you clicks yet? 👇\n\nSource: Google, via Search Engine Journal and Search Engine Roundtable (Dec 1, 2026)\n\n#SEO #GoogleSearchConsole #AIOverviews #AImarketing #digitalmarketing #marketingtips #AInews #generativeAI #searchmarketing #contentmarketing"
+}

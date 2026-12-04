@@ -1,0 +1,50 @@
+{
+ "handle": "whatai.did",
+ "series": "Try this",
+ "story": {
+  "kicker": "Figma x AI agent",
+  "title": "Figma's agent now works in *FigJam & Slides.*",
+  "sub": "New Reel: 6 things to hand it today."
+ },
+ "reel": {
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Try this: Figma agent",
+    "text": "Your sticky notes\ncan now\n*write* *the* *spec.*"
+   },
+   {
+    "type": "words",
+    "text": "Figma's agent is now in _FigJam_ and **Slides** on paid plans."
+   },
+   {
+    "type": "list",
+    "title": "In *FigJam*",
+    "items": [
+     "Group stickies into themes",
+     "Build journey maps from research",
+     "Turn crit feedback into a spec"
+    ]
+   },
+   {
+    "type": "list",
+    "title": "In *Slides*",
+    "items": [
+     "Adapt a deck for a new audience",
+     "Estimate runtime from speaker notes",
+     "Turn spreadsheet data into charts"
+    ]
+   },
+   {
+    "type": "words",
+    "text": "Pull context in from _Notion_ or _Google_ _Drive_ with connectors."
+   },
+   {
+    "type": "cta",
+    "text": "Which board would you hand to the *agent?*",
+    "button": "Follow @whatai.did"
+   }
+  ]
+ },
+ "caption": "Figma agent in FigJam and Figma Slides: your crit stickies can now become a spec. 🧩🤖\n\nThe Figma agent is now generally available in FigJam and Figma Slides on all paid plans.\n\n→ FigJam: set up brainstorm boards, build journey maps from research, group sticky notes into themes, organize action items with owners and due dates\n→ Select feedback stickies → Organize → Summarize to turn a crit into a spec\n→ Slides: adapt a deck for another audience, shorten copy, get feedback on your story, estimate runtime from speaker notes\n→ Share a spreadsheet screenshot and ask for a bar chart\n→ Add context → Connectors to pull in Notion or Google Drive\n\nTry this prompt on your next crit board: \"Summarize this discussion as a spec. Include decisions, next steps, and open questions.\"\n\nWhich board would you hand to the agent first? 👇\n\nSource: Figma blog, \"The Figma agent is now available in FigJam and Slides\" (Nov 23, 2026)\n\n#AIdesign #Figma #FigJam #UXdesign #UIdesign #AInews #generativeAI #productdesign #designsystems #marketingtips"
+}

@@ -1,0 +1,56 @@
+{
+ "handle": "whatai.did",
+ "series": "Week in AI design & marketing",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Week in AI · Nov 30 – Dec 4",
+   "title": "5 AI moves this week you *can't skip.*",
+   "sub": "Shopping, sound, docs and websites. One story per slide."
+  },
+  {
+   "kind": "stat",
+   "label": "01 · Shopify",
+   "value": "6.6x",
+   "title": "orders from *AI channels* vs. last year's Black Friday weekend.",
+   "body": "Shopify merchants sold **$18.1B**, up 24%. AI traffic to stores rose 5.8x."
+  },
+  {
+   "kind": "stat",
+   "label": "02 · Adobe Cyber Monday",
+   "value": "+72%",
+   "title": "better conversion from *AI-referred shoppers* on Cyber Monday.",
+   "body": "Last year it was 17%. AI traffic to US retail sites rose 91%."
+  },
+  {
+   "kind": "point",
+   "label": "03 · ByteDance Seed Audio 1.5",
+   "title": "Drop in a silent video. Get *dialogue, SFX and music.*",
+   "body": "Up to **6 minutes** per generation (was 2). Dubbing in **30+ languages**, with voices, effects and ambience as separate tracks.\n\nLive now on Dreamina."
+  },
+  {
+   "kind": "point",
+   "label": "04 · AWS Quick",
+   "title": "Your next deck may have an *AI co-editor* with its own cursor.",
+   "body": "Amazon launched **Quick Docs, Sheets and Slides**. Agents leave comments, make tracked changes and suggest edits.\n\nDocs preview in December, Sheets and Slides in January. From $20 per user/month."
+  },
+  {
+   "kind": "point",
+   "label": "05 · Webflow",
+   "title": "Update your site *from Slack.*",
+   "body": "**Webflow for Slack** is now generally available: update pages, draft CMS content, improve SEO and get form alerts in Slack.\n\nIts MCP server added site performance audits and campaign tools for Claude and ChatGPT."
+  },
+  {
+   "kind": "cta",
+   "title": "Which one *changes your week?*",
+   "body": "Save this recap.\nAI news for designers & marketers, every day.",
+   "source": "Sources: Shopify via PPC Land (Dec 1) · Adobe (Dec 1) · ByteDance Seed (Nov 30) · TechCrunch (Nov 30) · Webflow via Releasebot (Dec 2)"
+  }
+ ],
+ "story": {
+  "kicker": "Week in AI",
+  "title": "5 AI moves this week you *can't skip.*",
+  "sub": "Shopify, Adobe, Seed Audio 1.5, AWS Quick, Webflow. New recap carousel."
+ },
+ "caption": "Week in AI design & marketing: 5 moves from Shopify, Adobe, ByteDance, AWS and Webflow 🗓️🤖\n\n01 Shopify: orders from AI channels grew 6.6x vs. 2025 over Black Friday–Cyber Monday. Merchants sold $18.1B (+24%).\n02 Adobe: on Cyber Monday, AI-referred shoppers converted 72% better than other visitors (17% last year). AI traffic to US retail sites +91%.\n03 ByteDance Seed Audio 1.5: dialogue, sound effects and music from a silent video, up to 6 min, dubbing in 30+ languages. Live on Dreamina.\n04 AWS Quick: Quick Docs, Sheets and Slides with AI agents that comment, make tracked changes and work with their own cursor. Docs preview in December.\n05 Webflow for Slack is generally available: update pages, draft CMS content and improve SEO from Slack.\n\nSave this recap for your Monday planning 📌\nWhich one changes your week the most? 👇\n\nSources: Shopify via PPC Land (Dec 1, 2026) · Adobe (Dec 1, 2026) · ByteDance Seed (Nov 30, 2026) · TechCrunch (Nov 30, 2026) · Webflow updates via Releasebot (Dec 2, 2026)\n\n#AInews #AIdesign #UXdesign #UIdesign #generativeAI #marketingtips #digitalmarketing #ecommerce #Webflow #Shopify"
+}

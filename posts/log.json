@@ -41,5 +41,12 @@
     "title": "Figma agent now GA in FigJam and Figma Slides (Try this)",
     "source_url": "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/",
     "format": "reel"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "pm",
+    "title": "Week in AI recap: Shopify AI orders 6.6x, Adobe Cyber Monday AI +72% conversion, Seed Audio 1.5, AWS Quick Docs/Slides, Webflow for Slack",
+    "source_url": "https://ppc.land/shopify-merchants-sell-18-1bn-over-black-friday-weekend-up-24/ | https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record | https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production | https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/ | https://releasebot.io/updates/webflow",
+    "format": "recap-carousel"
   }
 ]

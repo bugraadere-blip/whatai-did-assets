@@ -1,0 +1,50 @@
+{
+ "handle": "whatai.did",
+ "series": "Try this",
+ "story": {
+  "kicker": "Framer x AI agent",
+  "title": "Framer comments can now *edit your site.*",
+  "sub": "New Reel: 2 agent updates in one week."
+ },
+ "reel": {
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Framer agent update",
+    "text": "Your feedback\ncan now\n*fix* *itself.*"
+   },
+   {
+    "type": "words",
+    "text": "Click **Apply** **with** **agent** on a Framer comment."
+   },
+   {
+    "type": "words",
+    "text": "The _Framer_ _Agent_ makes the change for you."
+   },
+   {
+    "type": "list",
+    "title": "*Comments* also got",
+    "items": [
+     "Image attachments",
+     "Filter by branch",
+     "Real-time sync"
+    ]
+   },
+   {
+    "type": "list",
+    "title": "Agent *design* *controls*",
+    "items": [
+     "Spacing, colors, fonts in chat",
+     "Shadows and transitions too",
+     "Custom controls for many layers"
+    ]
+   },
+   {
+    "type": "cta",
+    "text": "Would you let an agent apply *client* *feedback?*",
+    "button": "Follow @whatai.did"
+   }
+  ]
+ },
+ "caption": "Framer AI agent update: your design comments can now apply themselves. 💬🤖\n\nFramer shipped two agent updates this week:\n\n→ Agent-friendly comments (Dec 2): click \"Apply with agent\" on a comment and the Framer Agent makes the change\n→ Comments also work with Automations, the Slack Agent and MCP clients\n→ Plus: images in comments, filter the Comments panel by branch, real-time sync\n→ Agent design controls (Nov 30): ask for a visual change and get spacing, color, font, shadow and transition controls right in the chat\n→ Ask for custom controls that adjust multiple layers at once to keep a page consistent\n\nTry this: leave yourself one comment on a live page, then hit Apply with agent and compare the result to your own fix.\n\nWould you let an agent apply client feedback directly? 👇\n\nSource: Framer Updates, \"Agent-Friendly Comments\" (Dec 2, 2026) and \"Agents: Design Controls\" (Nov 30, 2026)\n\n#AIdesign #Framer #webdesign #UXdesign #UIdesign #AInews #generativeAI #nocode #designfeedback #marketingtips"
+}

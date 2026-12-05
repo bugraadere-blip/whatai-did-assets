@@ -1,52 +1,67 @@
 [
-  {
-    "date": "2026-12-02",
-    "slot": "am",
-    "title": "Canva opens its design tools to AI agents (MCP GA)",
-    "source_url": "https://dataconomy.com/2026/11/25/canva-opens-design-tools-to-ai-agents-and-developers",
-    "format": "carousel"
-  },
-  {
-    "date": "2026-12-02",
-    "slot": "pm",
-    "title": "Adobe: AI-driven Black Friday traffic doubled, converted 68% better",
-    "source_url": "https://www.washingtonpost.com/wp-intelligence/ai-tech-brief/2026/12/01/ai-tech-brief-ais-shopping-boost/",
-    "format": "reel"
-  },
-  {
-    "date": "2026-12-02",
-    "slot": "deal",
-    "title": "Adobe Creative Cloud Pro 57% off until Dec 6",
-    "source_url": "https://www.creativebloq.com/deals/adobes-black-friday-deal-is-its-biggest-in-years-with-57-percent-off-creative-cloud-pro",
-    "format": "deal-post+story",
-    "ends": "2026-12-06"
-  },
-  {
-    "date": "2026-12-03",
-    "slot": "am",
-    "title": "Instagram: unlabeled realistic AI images lose recommendations",
-    "source_url": "https://pasqualepillitteri.it/en/news/38641/instagram-unlabeled-realistic-ai-photos-recommendations",
-    "format": "reel"
-  },
-  {
-    "date": "2026-12-03",
-    "slot": "pm",
-    "title": "Search Console adds clicks and CTR from AI Overviews and AI Mode",
-    "source_url": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
-    "format": "reel"
-  },
-  {
-    "date": "2026-12-04",
-    "slot": "am",
-    "title": "Figma agent now GA in FigJam and Figma Slides (Try this)",
-    "source_url": "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/",
-    "format": "reel"
-  },
-  {
-    "date": "2026-12-04",
-    "slot": "pm",
-    "title": "Week in AI recap: Shopify AI orders 6.6x, Adobe Cyber Monday AI +72% conversion, Seed Audio 1.5, AWS Quick Docs/Slides, Webflow for Slack",
-    "source_url": "https://ppc.land/shopify-merchants-sell-18-1bn-over-black-friday-weekend-up-24/ | https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record | https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production | https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/ | https://releasebot.io/updates/webflow",
-    "format": "recap-carousel"
-  }
+ {
+  "date": "2026-12-02",
+  "slot": "am",
+  "title": "Canva opens its design tools to AI agents (MCP GA)",
+  "source_url": "https://dataconomy.com/2026/11/25/canva-opens-design-tools-to-ai-agents-and-developers",
+  "format": "carousel"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "pm",
+  "title": "Adobe: AI-driven Black Friday traffic doubled, converted 68% better",
+  "source_url": "https://www.washingtonpost.com/wp-intelligence/ai-tech-brief/2026/12/01/ai-tech-brief-ais-shopping-boost/",
+  "format": "reel"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "deal",
+  "title": "Adobe Creative Cloud Pro 57% off until Dec 6",
+  "source_url": "https://www.creativebloq.com/deals/adobes-black-friday-deal-is-its-biggest-in-years-with-57-percent-off-creative-cloud-pro",
+  "format": "deal-post+story",
+  "ends": "2026-12-06"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "am",
+  "title": "Instagram: unlabeled realistic AI images lose recommendations",
+  "source_url": "https://pasqualepillitteri.it/en/news/38641/instagram-unlabeled-realistic-ai-photos-recommendations",
+  "format": "reel"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "pm",
+  "title": "Search Console adds clicks and CTR from AI Overviews and AI Mode",
+  "source_url": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
+  "format": "reel"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "am",
+  "title": "Figma agent now GA in FigJam and Figma Slides (Try this)",
+  "source_url": "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/",
+  "format": "reel"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "pm",
+  "title": "Week in AI recap: Shopify AI orders 6.6x, Adobe Cyber Monday AI +72% conversion, Seed Audio 1.5, AWS Quick Docs/Slides, Webflow for Slack",
+  "source_url": "https://ppc.land/shopify-merchants-sell-18-1bn-over-black-friday-weekend-up-24/ | https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record | https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production | https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/ | https://releasebot.io/updates/webflow",
+  "format": "recap-carousel"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "am",
+  "title": "Framer agent: Apply-with-agent comments + in-chat design controls (Try this)",
+  "source_url": "https://www.framer.com/updates/agent-friendly-comments | https://www.framer.com/updates/agents-design-controls",
+  "format": "reel"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "deal",
+  "title": "Decktopus Pro annual 66% off with code BF26 until Dec 11",
+  "source_url": "https://zplatform.ai/ai-black-friday-deals/decktopus/ | https://deploysaga.com/posts/cyber-week-2026-deals-18-software-vps-offers-still-live | https://www.ebaqdesign.com/blog/black-friday",
+  "format": "deal-post+story",
+  "ends": "2026-12-11"
+ }
 ]

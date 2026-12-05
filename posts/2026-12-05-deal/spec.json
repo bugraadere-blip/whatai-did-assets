@@ -1,0 +1,40 @@
+{
+ "handle": "whatai.did",
+ "series": "Deal alert",
+ "story": {
+  "kind": "deal",
+  "label": "Deal alert",
+  "ends": "Dec 11",
+  "product": "Decktopus Pro (annual)",
+  "discount": "-66%",
+  "price": "~$40.76/yr",
+  "was": "$119.88",
+  "body": "AI presentation builder.\nCode **BF26** at checkout.",
+  "fine": "First year, annual plans. Confirm the total at checkout."
+ },
+ "slides": [
+  {
+   "kind": "deal",
+   "label": "Deal of the day",
+   "ends": "Dec 11",
+   "product": "Decktopus Pro (annual)",
+   "discount": "-66%",
+   "price": "~$40.76/yr",
+   "was": "$119.88",
+   "body": "AI presentation builder. Pro includes **750 AI credits/month** (about 150 slides, per Decktopus). Use code **BF26** at checkout.",
+   "fine": "First year, annual plans only. Confirm the final total at checkout."
+  },
+  {
+   "kind": "point",
+   "label": "Who should grab it",
+   "title": "Worth it if you *pitch every week.*",
+   "body": "**Marketers & freelancers:** turn briefs into client decks fast.\n\n**Monthly users:** the code is for annual plans only.\n\n**Students:** Decktopus lists a separate 50% student code. It is not confirmed that it stacks with BF26."
+  },
+  {
+   "kind": "cta",
+   "title": "Never miss an *AI deal.*",
+   "body": "Tool deals for designers and marketers,\nevery other day.",
+   "source": "Sources: zplatform.ai, DeploySaga, Ebaq Design (deal listings)"
+  }
+ ]
+}

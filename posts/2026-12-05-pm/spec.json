@@ -1,0 +1,49 @@
+{
+ "handle": "whatai.did",
+ "series": "Marketer's take",
+ "story": {
+  "kicker": "SEO study",
+  "title": "Google's #1 spot lost *44%* of its click rate.",
+  "sub": "New Reel: what SE Ranking found in 33,553 sites."
+ },
+ "reel": {
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "SEO study, Nov 30",
+    "text": "Ranking #1\non Google\nis worth *less.*"
+   },
+   {
+    "type": "words",
+    "text": "SE Ranking checked **33,553** sites' Search Console data."
+   },
+   {
+    "type": "stat",
+    "kicker": "Early 2025 vs. mid-2026",
+    "value": "−44%",
+    "label": "median CTR of the #1 result"
+   },
+   {
+    "type": "stat",
+    "kicker": "On desktop",
+    "value": "−88%",
+    "label": "#1 CTR: 16.7% down to 2.1%"
+   },
+   {
+    "type": "list",
+    "title": "What to *do* *now*",
+    "items": [
+     "Forecast #1 at 9%, not 16%",
+     "Split CTR: desktop vs. mobile",
+     "Report clicks, not just rank"
+    ]
+   },
+   {
+    "type": "cta",
+    "text": "Is your #1 ranking still *paying* *off?*",
+    "button": "Follow @whatai.did"
+   }
+  ]
+ },
+ "caption": "Google SEO study: the #1 organic result lost 44% of its click-through rate. 📉🔎\n\nSE Ranking analyzed Search Console data from 33,553 websites (US, France, Germany, Spain, Netherlands), non-branded queries, Jan–Apr 2025 vs. May–Aug 2026:\n\n→ Median CTR at #1: 15.9% → 9.0% (−44%)\n→ #2: 5.6% → 4.0% · #3: 4.6% → 3.0%\n→ Desktop #1: 16.7% → 2.1% (−88%). Mobile barely moved: 15.6% → 15.2%\n→ AI Overviews showed on 84.16% of SE Ranking's tracked queries in Sept 2026 (28.66% in May 2025)\n\nWhat to do:\n→ Forecast with 9% / 4% / 3% for #1–#3 if you lack your own data\n→ Split CTR by device before you call it a sitewide drop\n→ Put clicks next to rankings in client reports\n\nIs your #1 ranking still paying off? 👇\n\nSource: SE Ranking, \"Google Organic CTR Study 2026\" (Nov 30, 2026)\n\n#SEO #GoogleSearch #AIOverviews #searchmarketing #AInews #marketingtips #digitalmarketing #contentmarketing #generativeAI"
+}

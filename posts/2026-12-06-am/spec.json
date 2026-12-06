@@ -1,0 +1,20 @@
+{
+ "handle": "whatai.did",
+ "series": "Try this",
+ "story": {
+  "kicker": "Canva x AI",
+  "title": "Canva Craft now learns from *12 of your images.*",
+  "sub": "New Reel: how to try it today."
+ },
+ "reel": {
+  "scenes": [
+   {"type": "hook", "kicker": "Canva AI update", "text": "Show Canva\nyour *brand,*\nnot a prompt."},
+   {"type": "words", "text": "**Canva** **Craft** now takes your own images as _references._"},
+   {"type": "stat", "kicker": "Per prompt", "value": "12", "label": "reference images you can attach"},
+   {"type": "list", "title": "Mix *in*", "items": ["Product, model and location shots", "Logos and brand colors", "Then edit one part, keep the rest"]},
+   {"type": "list", "title": "Try it *today*", "items": ["Open Dream Lab in Canva", "Pick Craft, add references", "Split it with Magic Layers"]},
+   {"type": "cta", "text": "Would you trust AI with your *brand* *look?*", "button": "Follow @whatai.did"}
+  ]
+ },
+ "caption": "Canva AI update: Canva Craft can now design from your own reference images. 🎨\n\nCanva's in-house image model Craft just got image referencing:\n\n→ Attach up to 12 reference images to one prompt\n→ Use product photos, people, logos or color tones as references\n→ Craft combines them into a new design that follows your prompt\n→ After generating, ask it to change one part (a shirt color, the background) and keep the rest\n→ Magic Layers splits the result into editable elements\n→ Available worldwide in Dream Lab and through Canva's Public API\n\nTry this: open Dream Lab, select Craft, add your product shot + logo + a past campaign image, and prompt a new campaign visual.\n\nWould you trust AI with your brand's look? 👇\n\nSource: Canva Newsroom, \"Image referencing now in Canva Craft\" (Dec 4, 2026), via RAiNMaker and ToolWise\n\n#AIdesign #Canva #CanvaCraft #UXdesign #UIdesign #AInews #generativeAI #graphicdesign #brandDesign #marketingtips"
+}

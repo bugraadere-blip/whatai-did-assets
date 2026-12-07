@@ -1,0 +1,51 @@
+{
+ "handle": "whatai.did",
+ "series": "Deal alert",
+ "story": {
+  "kind": "deal",
+  "label": "Deal alert",
+  "ends": "Dec 25",
+  "product": "Get Illustrations, 1 year",
+  "discount": "-30%",
+  "price": "$136.50",
+  "was": "$195",
+  "body": "Illustrations for UI, decks and posts.\nCode **BLACKFRIDAY30** at checkout.",
+  "fine": "One-time payment for 1 year. Confirm the total at checkout."
+ },
+ "slides": [
+  {
+   "kind": "deal",
+   "label": "Deal of the day",
+   "ends": "Dec 25",
+   "product": "Get Illustrations (1-year plan)",
+   "discount": "-30%",
+   "price": "$136.50",
+   "was": "$195",
+   "body": "Illustration library for websites, apps, decks and social posts. Paid once for **one year**. Use code **BLACKFRIDAY30** at checkout.",
+   "fine": "Ends Dec 25, 11:59 pm Pacific. Prices as listed by Get Illustrations; confirm the total at checkout."
+  },
+  {
+   "kind": "deal",
+   "label": "For small teams",
+   "ends": "Dec 25",
+   "product": "Illustrations + icons, 2 seats",
+   "discount": "-30%",
+   "price": "$174.30",
+   "was": "$249",
+   "body": "Adds icons and **2 team seats**. Same code: **BLACKFRIDAY30**. Single packs and collections are 30% off too.",
+   "fine": "Paid once for one year. Confirm the total at checkout."
+  },
+  {
+   "kind": "point",
+   "label": "Who should grab it",
+   "title": "Worth it if you *ship visuals weekly.*",
+   "body": "**Designers & marketers:** landing pages, decks and posts that need consistent illustrations.\n\n**Need just one style?** Buy a single pack, also 30% off.\n\n**3-month plan:** 30% off the first 3 months only ($69.30, then $99). No code box: use the buttons on the Black Friday page."
+  },
+  {
+   "kind": "cta",
+   "title": "Never miss an *AI deal.*",
+   "body": "Tool deals for designers and marketers,\nevery other day.",
+   "source": "Sources: getillustrations.com (official sale page), bfdeals.here"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "handle": "whatai.did",
+ "series": "Marketer's take",
+ "story": {
+  "kicker": "IAB research",
+  "title": "AI chat is hiding *what drove* the sale.",
+  "sub": "New Reel: 39% of advertisers lost search query data."
+ },
+ "reel": {
+  "scenes": [
+   {"type": "hook", "kicker": "IAB study, Dec 3", "text": "You see\nthe sale.\n*Not* *what* *drove* *it.*"},
+   {"type": "words", "text": "**IAB** surveyed _350_ US measurement leads at brands and agencies."},
+   {"type": "stat", "kicker": "Path to purchase", "value": "78%", "label": "report some tracking disruption from AI chat"},
+   {"type": "stat", "kicker": "Biggest signal loss", "value": "39%", "label": "lost search query data"},
+   {"type": "list", "title": "Most *at* *risk*", "items": ["Paid search: 56%", "Organic search: 54%", "Social media: 32%"]},
+   {"type": "cta", "text": "Can you still tell *what* *drove* your last sale?", "button": "Follow @whatai.did"}
+  ]
+ },
+ "caption": "IAB study: AI chat discovery is breaking ad attribution. You see the sale, not what drove it. 📉🔍\n\nAdvertiser Perceptions surveyed 350 US measurement decision makers at brands and agencies with $1M+ annual ad budgets (fieldwork Jul 30 – Aug 19, 2026) for IAB:\n\n→ 78% report at least some disruption to tracking the path to purchase\n→ 39% lost search query data, the biggest signal loss\n→ 19% saw conversion data decline, so conversions hold up best\n→ 63% say time on site and pages viewed are less reliable\n→ Most at risk: paid search (56%), organic search (54%), social (32%)\n→ 61% of those who lost referral data blame AI platforms; 38% of those who lost conversion or engagement data say their own tracking doesn't capture it\n\nThe upside: 65% see AI discovery as a measurement opportunity. Only 7% call it a major disruption.\n\n\"Knowing a sale happened isn't the same as knowing what led to it.\" (Jack Koch, IAB)\n\nCan you still tell what drove your last sale? 👇\n\nSource: IAB / Advertiser Perceptions, \"AI Is Disrupting the Path to Purchase\" (Dec 3, 2026), via PPC Land and Marketing Dive\n\n#IAB #attribution #marketingmeasurement #PPC #searchmarketing #AInews #marketingtips #digitalmarketing #generativeAI"
+}

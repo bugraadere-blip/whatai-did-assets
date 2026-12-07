@@ -84,5 +84,12 @@
   "title": "Google Ads: exact & phrase match eligible for ads in AI Overviews and AI Mode",
   "source_url": "https://seroundtable.com/google-ads-exact-phrase-match-ai-42680.html",
   "format": "carousel"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "am",
+  "title": "Figma agent accepts MP4 video attachments as visual references (up to 50 MB, Figma Design) (Try this)",
+  "source_url": "https://help.figma.com/hc/en-us/articles/31304529835671 | https://releasebot.io/updates/figma",
+  "format": "reel"
  }
 ]

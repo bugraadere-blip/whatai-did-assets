@@ -1,0 +1,20 @@
+{
+ "handle": "whatai.did",
+ "series": "Try this",
+ "story": {
+  "kicker": "Figma x AI agent",
+  "title": "Figma's agent now takes *video references.*",
+  "sub": "New Reel: how to try it today."
+ },
+ "reel": {
+  "scenes": [
+   {"type": "hook", "kicker": "Try this: Figma agent", "text": "Stop typing\nprompts.\n*Attach* *a* *video.*"},
+   {"type": "words", "text": "**Figma's** agent chats now accept _MP4_ files as visual references."},
+   {"type": "stat", "kicker": "Per video", "value": "50MB", "label": "max MP4 size in Figma Design"},
+   {"type": "list", "title": "Good to *know*", "items": ["Works in Figma Design only", "Visuals only, no audio", "It can't read canvas videos"]},
+   {"type": "list", "title": "Try it *today*", "items": ["Screen-record a flow", "Attach the MP4 in chat", "Ask it to use it as reference"]},
+   {"type": "cta", "text": "What would you *show* the *agent* first?", "button": "Follow @whatai.did"}
+  ]
+ },
+ "caption": "Figma agent update: you can now attach videos to your agent chats as visual references. 🎬\n\nSince Dec 4, the Figma agent accepts video attachments:\n\n→ Attach MP4 files up to 50 MB to an agent chat\n→ The agent uses the video's visuals as a reference, not its audio\n→ Works in Figma Design only\n→ The agent can't view videos placed on the canvas, so attach the file in chat\n→ No limit on attachments per agent chat, per Figma's help center\n\nTry this: screen-record a flow or interaction you want to reference, export it as MP4, attach it in the agent chat, and ask the agent to use it as a reference for your next frames.\n\nWhat would you show the agent first? 👇\n\nSource: Figma release notes (Dec 4, 2026) and Figma Help Center, \"Attach files to a prompt in the Figma agent and Figma Make\"\n\n#AIdesign #Figma #FigmaAI #UXdesign #UIdesign #AInews #generativeAI #productdesign #motiondesign #marketingtips"
+}

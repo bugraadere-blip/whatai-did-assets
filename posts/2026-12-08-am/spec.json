@@ -1,0 +1,20 @@
+{
+ "handle": "whatai.did",
+ "series": "Try this",
+ "story": {
+  "kicker": "ElevenLabs x video",
+  "title": "ElevenLabs Flows now *edits video* on the canvas.",
+  "sub": "New Reel: what changed and how to try it."
+ },
+ "reel": {
+  "scenes": [
+   {"type": "hook", "kicker": "AI news, Dec 7", "text": "Your AI canvas\njust got a\n*video* *timeline.*"},
+   {"type": "words", "text": "**ElevenLabs** put its _multi-track_ video editor inside Flows."},
+   {"type": "words", "text": "The Flows Agent can *build* and *edit* the timeline from a description."},
+   {"type": "list", "title": "Also *new*", "items": ["Voice Design from a prompt or image", "Default models and aspect ratios", "Topaz upscaling controls"]},
+   {"type": "list", "title": "Try it *today*", "items": ["Add a Studio node to a Flow", "Connect your clips, audio, text", "Ask the agent to cut a draft"]},
+   {"type": "cta", "text": "Would you let an *agent* cut your *first* *edit?*", "button": "Follow @whatai.did"}
+  ]
+ },
+ "caption": "ElevenLabs Flows update: the AI canvas now has a full multi-track video editor. 🎬\n\nWhat ElevenLabs shipped on Dec 7:\n\n→ Studio node: trim, arrange and layer clips on a multi-track timeline, then export without leaving the Flow\n→ Flows Agent: builds and edits the timeline from a description\n→ Voice Design node: create a voice from a text prompt or a character image and reuse it across the Flow\n→ Templates and Apps: rerun a whole video workflow with new inputs\n→ Preferences: default models, aspect ratios and resolutions, synced with collaborators and the agent\n→ Topaz upscaling controls, plus node snapping, hidden connections and an autoplay toggle\n\nTry this: add a Studio node, connect your video, image, audio and text nodes, and ask the Flows Agent to assemble a first cut. Then fine-tune it on the timeline.\n\nWould you let an agent cut your first edit? 👇\n\nSource: ElevenLabs, \"What's new in Flows: video editing, voice design, smarter setup and a cleaner canvas\" (Dec 7, 2026)\n\n#AIdesign #ElevenLabs #AIvideo #videoediting #UXdesign #AInews #generativeAI #contentcreation #marketingtips #digitalmarketing"
+}

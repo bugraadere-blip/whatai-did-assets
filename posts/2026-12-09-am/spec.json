@@ -1,0 +1,20 @@
+{
+ "handle": "whatai.did",
+ "series": "AI news",
+ "story": {
+  "kicker": "Canva x AI",
+  "title": "Canva swapped a dozen+ AI agents for *one.*",
+  "sub": "New Reel: meet Cora and how to try it."
+ },
+ "reel": {
+  "scenes": [
+   {"type": "hook", "kicker": "AI news, Dec 8", "text": "Canva swapped\na dozen+ agents\nfor *one.*"},
+   {"type": "words", "text": "Meet **Cora**: one chat that builds _editable_ decks, sites, posts and emails."},
+   {"type": "stat", "kicker": "Canva's own claim", "value": "90%", "label": "lower cost to run than April's Canva AI"},
+   {"type": "words", "text": "It surfaces *human-made* templates as you type. Creators get _paid._"},
+   {"type": "list", "title": "Try it *today*", "items": ["Rolling out, free plan included", "Pick Standard, Premium or Ultra", "Ask for a deck, then edit it"]},
+   {"type": "cta", "text": "Will *Cora* write your *first* *draft?*", "button": "Follow @whatai.did"}
+  ]
+ },
+ "caption": "Canva Cora is here: one AI agent instead of a dozen-plus. 🎨\n\nWhat Canva launched on Dec 8:\n\n→ Cora replaces Canva AI's more than a dozen specialized agents with one agent across presentations, docs, websites, videos, social posts, emails and spreadsheets\n→ Everything it makes stays fully editable\n→ Human-made templates appear in real time as you type, and Canva pays creators when their template is picked\n→ It can pull context from Slack, Salesforce, Gmail, Notion, your brand assets and past designs\n→ Model selector: Standard, Premium or Ultra intelligence\n→ Canva says it costs 90%+ less to run than the April version of Canva AI\n\nTry this: when Cora shows up in your account (rolling out globally, free plan included, over the coming weeks), ask it for a 5-slide deck from your brand kit, then edit the slides by hand.\n\nWill Cora write your first draft, or do you still start from a blank canvas? 👇\n\nSources: TechCrunch, 9to5Mac (Dec 8, 2026)\n\n#AIdesign #Canva #CanvaAI #UXdesign #UIdesign #AInews #generativeAI #graphicdesign #marketingtips #digitalmarketing"
+}

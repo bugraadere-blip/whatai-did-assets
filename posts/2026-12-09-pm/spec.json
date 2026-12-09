@@ -1,0 +1,21 @@
+{
+ "handle": "whatai.did",
+ "series": "Marketer's take",
+ "story": {
+  "kicker": "ChatGPT ads",
+  "title": "ChatGPT ads just hit a *$3B* run rate.",
+  "sub": "New Reel: what it means for your 2027 budget."
+ },
+ "reel": {
+  "scenes": [
+   {"type": "hook", "kicker": "AI news, Dec 3", "text": "ChatGPT ads\njust tripled\nin *4* *months.*"},
+   {"type": "stat", "kicker": "Cyber Monday, annualized", "value": "$3B", "label": "ChatGPT ads run rate, per OpenAI's CFO"},
+   {"type": "words", "text": "Launched in **February.** \n $1B run rate by _August._"},
+   {"type": "stat", "kicker": "Per CFO Sarah Friar", "value": "100K+", "label": "advertisers have used ChatGPT ads"},
+   {"type": "words", "text": "Now in _90_ countries. But it's *one* day's spend, not steady yet."},
+   {"type": "list", "title": "What to *do*", "items": ["Test a small ChatGPT ads budget", "Track AI chat as its own channel", "Write ads that answer questions"]},
+   {"type": "cta", "text": "Would you move budget to *ChatGPT* *ads?*", "button": "Follow @whatai.did"}
+  ]
+ },
+ "caption": "ChatGPT ads hit a $3 billion annualized run rate on Cyber Monday. 📈\n\nOpenAI CFO Sarah Friar shared the number at Axios' AI+ Summit in San Francisco on Dec 3:\n\n→ ChatGPT ads launched in February\n→ $1B run rate on Aug 31, $3B about four months later\n→ Ads now run in 90 countries\n→ More than 100,000 advertisers have used the platform\n→ The catch: $3B is annualized from one day of Cyber Monday spend. Friar: \"It will take a bit for that to become a steady run rate.\"\n\nWhy it matters: AI chat is becoming a real paid channel, while OpenAI's total revenue (about $50B annualized at the end of November, per the WSJ) sits roughly 20% below target.\n\nSave this for your 2027 media plan. Would you move budget from search to ChatGPT ads? 👇\n\nSources: Adweek (Dec 4, 2026), The Next Web (Dec 7, 2026)\n\n#ChatGPT #ChatGPTAds #OpenAI #AIads #PPC #AInews #generativeAI #digitalmarketing #marketingtips #paidmedia"
+}

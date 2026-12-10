@@ -1,0 +1,13 @@
+{
+  "handle": "whatai.did",
+  "series": "Marketer's take",
+  "reel": {
+    "theme": "ink",
+    "transition": "zoom",
+    "scenes": [
+      {"type": "hook", "kicker": "IAB study, Dec 3", "text": "AI chat is\nhiding what\ndrove the *sale.*"},
+      {"type": "chart", "kicker": "Advertisers reporting...", "title": "Signal *loss*", "bars": [{"label": "Any disruption", "value": "78%"}, {"label": "Search queries", "value": "39%"}, {"label": "Conversions", "value": "19%"}]},
+      {"type": "cta", "text": "Can you still tell what drove your *last* *sale?*", "button": "Follow @whatai.did"}
+    ]
+  }
+}

@@ -26,6 +26,20 @@ The account is **reels-first and animation-heavy**: every am and pm main post is
 Carousels are used only for the Friday recap and deal posts. Never fall back to a static carousel for am/pm
 just because it is easier; if a story has few facts, make a shorter reel (5 scenes) instead.
 
+## Motion & variety rules (owner request, 2026-12-09)
+The owner wants posts that look different from each other and feel more animated. Every am/pm reel must follow these:
+- **Theme rotation** (`reel.theme`): am = `"light"`, pm = `"dark"`, Friday recap = `"ink"`. Never two posts in a row with the same theme.
+- **Transition rotation** (`reel.transition`): cycle `whip` → `zoom` → `rise` → `mask`. Read the last entry in `posts/log.json` and use the next one.
+- **At least 2 motion scenes per reel**, chosen to fit the story (docs at the top of `engine/kinetic.py`, references in `engine/examples/motion-*.json`):
+  - `prompt` when the story is about a tool you can prompt (show a realistic prompt being typed and the UI building).
+  - `chart` when the source has 2-4 comparable numbers (every value must be in the source).
+  - `compare` for before/after, old vs new, AI draft vs fixed.
+  - `phone` for app features, steps, or a 3-item checklist.
+- At most 2 plain `words` scenes per reel. Keep 15-24 s total.
+- Add `"theme"` and `"transition"` to the `posts/log.json` entry so the next run can rotate.
+- Sample frames of every motion scene when checking the render (section 3).
+- Hashtags: Instagram allows at most 5 per post. Use 3-5 (overrides the 8-10 below).
+
 ## Deals pillar (every am run)
 Besides the main post, the **am** run also looks for ONE live deal on a tool designers/marketers use
 (Adobe, Figma, Canva, Framer, Webflow, Midjourney, Runway, ElevenLabs, Notion, Jasper, Semrush, Buffer, Later, CapCut, Envato, Creative Market, UI kits, courses).
@@ -85,7 +99,7 @@ Create `posts/YYYY-MM-DD-{am|pm}/spec.json` (see `posts/2026-12-02-am/spec.json`
   - Every number shown on screen must be in the source; `stat` labels say what the number measures.
   - The old static-card reel is still available with `"style": "classic"` in `reel`; do not use it for new posts.
 - `story`: kicker, title (≤ 10 words), sub.
-- Caption: hook line + 2-4 short lines/bullets + a question to drive comments + `Source: X (date)` + 8-10 hashtags (mix: #AIdesign #UXdesign #UIdesign #AInews #generativeAI #marketingtips #digitalmarketing + 2-3 topic tags).
+- Caption: hook line + 2-4 short lines/bullets + a question to drive comments + `Source: X (date)` + 3-5 hashtags (Instagram's limit is 5): 2-3 niche tags (#AIdesign #UXdesign #AImarketing) + 1-2 topic tags.
 
 ## 3. Render and check
 `python3 engine/render.py posts/<dir>/spec.json` → slide-XX.png (1080x1350), story.png (1080x1920), reel.mp4 + reel-cover.jpg.

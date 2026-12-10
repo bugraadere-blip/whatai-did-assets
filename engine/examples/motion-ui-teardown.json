@@ -1,0 +1,16 @@
+{
+  "handle": "whatai.did",
+  "series": "UI Teardown",
+  "reel": {
+    "theme": "light",
+    "transition": "mask",
+    "scenes": [
+      {"type": "hook", "kicker": "Try this", "text": "AI built\nthis UI.\nIt has *3* *mistakes.*"},
+      {"type": "prompt", "tool": "Figma Make", "kicker": "The prompt", "text": "Design a fintech onboarding screen with a clear sign-up button"},
+      {"type": "compare", "kicker": "Mistake 01", "before": {"label": "AI draft", "text": "Gray button\non a gray card"}, "after": {"label": "Fixed", "text": "One *coral* CTA.\n4.5:1 contrast."}},
+      {"type": "compare", "kicker": "Mistake 02", "before": {"label": "AI draft", "text": "5 font sizes\non one screen"}, "after": {"label": "Fixed", "text": "A *3-step*\ntype scale."}},
+      {"type": "phone", "title": "Your *checklist*", "items": ["Text contrast 4.5:1", "One primary button", "8-pt spacing grid"]},
+      {"type": "cta", "text": "Which one did *you* *spot?*", "button": "Follow @whatai.did"}
+    ]
+  }
+}

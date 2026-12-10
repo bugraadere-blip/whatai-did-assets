@@ -1,0 +1,22 @@
+{
+ "handle": "whatai.did",
+ "series": "Marketer's take",
+ "story": {
+  "kicker": "Marketer's take",
+  "title": "The top Christmas ad was *AI-made.*",
+  "sub": "New Reel: what really made it win."
+ },
+ "reel": {
+  "theme": "dark",
+  "transition": "whip",
+  "scenes": [
+   {"type": "hook", "kicker": "System1, Dec 9", "text": "The top\nChristmas ad\nwas *AI-made.*"},
+   {"type": "compare", "kicker": "9 ads hit the max 5.9 Stars", "title": "Won on a *tiebreak*", "before": {"label": "Handmade: Morrisons", "text": "5.9 Stars\n1.68 Spike"}, "after": {"label": "AI-made: Coca-Cola", "text": "5.9 Stars\n*1.70* Spike"}},
+   {"type": "words", "text": "Viewers give no _extra_ points for handmade *or* AI."},
+   {"type": "chart", "kicker": "System1: the Cost of Dull", "title": "Average *Stars*", "bars": [{"label": "<30% feel nothing", "value": "4.7"}, {"label": "UK avg 2026", "value": "4.3"}, {"label": ">40% feel nothing", "value": "3.0"}]},
+   {"type": "phone", "title": "What to *steal*", "items": ["Lean on brand assets", "Make people feel something", "Aim for 36-65 seconds"]},
+   {"type": "cta", "text": "Would you run an *AI-made* holiday ad?", "button": "Follow @whatai.did"}
+  ]
+ },
+ "caption": "Coca-Cola's AI-made ad tops System1's 2026 UK Christmas ad ranking. 🎄\n\nWhat System1 published on Dec 9:\n\n→ 9 ads hit the maximum 5.9 Stars (long-term brand-building score)\n→ Coca-Cola's \"Holidays Are Coming\" won the tiebreak on Spike (short-term sales potential): 1.70 vs Morrisons' 1.68\n→ It was the only top-10 ad made with generative AI\n→ System1 credits decades of brand consistency (trucks, music, visual assets), not the technology\n→ \"Consumers don't award extra points for an ad being handmade or AI-generated.\" (Andrew Tindall, System1)\n\nThe bigger lesson, the \"Cost of Dull\": ads that left under 30% of viewers feeling nothing averaged 4.7 Stars, vs 3.0 for ads above 40%. The 2026 UK average was 4.3.\n\nWorth knowing: the scores are predictions, not sales results, and the release does not say whether the ranked cut is the 2026 or 2025 version. Coca-Cola's 2026 US lead spot was made without generative AI.\n\nWould you run an AI-made holiday ad for your brand? 👇\n\nSource: PPC Land / System1 (Dec 9, 2026)\n\n#AImarketing #CocaCola #ChristmasAds #Advertising #GenerativeAI"
+}

@@ -1,0 +1,47 @@
+{
+ "handle": "whatai.did",
+ "series": "AI news",
+ "story": {
+  "kicker": "Midjourney x AI",
+  "title": "Midjourney V9 draws *while you type.*",
+  "sub": "New Reel: how to try it today."
+ },
+ "reel": {
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "AI news, Dec 9",
+    "text": "Midjourney now\ndraws while\nyou *type.*"
+   },
+   {
+    "type": "words",
+    "text": "**V9** is out. A _live_ preview forms in the prompt bar as you write."
+   },
+   {
+    "type": "stat",
+    "kicker": "New upscaler",
+    "value": "4K",
+    "label": "replaces the old 2K upscaler"
+   },
+   {
+    "type": "words",
+    "text": "New *thinking* mode for long, complex prompts. Better _text_ in images."
+   },
+   {
+    "type": "list",
+    "title": "Try it *today*",
+    "items": [
+     "Open the Midjourney web app",
+     "Type slowly, watch the preview",
+     "Use thinking mode for long briefs"
+    ]
+   },
+   {
+    "type": "cta",
+    "text": "Will *live* *previews* change how you prompt?",
+    "button": "Follow @whatai.did"
+   }
+  ]
+ },
+ "caption": "Midjourney V9 is here: images that form while you type. 🎨\n\nWhat Midjourney shipped on Dec 9:\n\n→ Live preview: an image builds in the prompt bar as you write, on the redesigned website\n→ A 4K upscaler replaces the old 2K one\n→ Thinking mode for long, complex prompts\n→ Better handling of longer prompts and paragraph-length text in images\n→ V9 becomes the default for the community, and you can switch back to V8.2\n\nTry this: open the Midjourney web app, type your prompt slowly and watch the preview change word by word. For a detailed brief (layout, copy, several objects), turn on thinking mode. Lapsed subscribers can log in for 25 free generations to test V9.\n\nNote: the redesigned site is rolling out gradually, and image creation needs a subscription.\n\nWill live previews change how you write prompts? 👇\n\nSources: The Defiant, AlphaSignal (Dec 9, 2026), Lookonchain (Dec 10, 2026)\n\n#AIdesign #Midjourney #MidjourneyV9 #AIart #UXdesign #UIdesign #AInews #generativeAI #graphicdesign #marketingtips"
+}

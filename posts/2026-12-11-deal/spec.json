@@ -1,0 +1,40 @@
+{
+ "handle": "whatai.did",
+ "series": "Deal alert",
+ "story": {
+  "kind": "deal",
+  "label": "Deal alert",
+  "ends": "Dec 15",
+  "product": "ElevenLabs Starter, 1st month",
+  "discount": "-83%",
+  "price": "$1",
+  "was": "$6",
+  "body": "AI voiceovers for reels and ads.\n**Commercial license** included.",
+  "fine": "Monthly plan, then $6/mo. Confirm terms at checkout."
+ },
+ "slides": [
+  {
+   "kind": "deal",
+   "label": "Deal of the day",
+   "ends": "Dec 15",
+   "product": "ElevenLabs Starter (monthly)",
+   "discount": "-83%",
+   "price": "$1",
+   "was": "$6",
+   "body": "Your **first month for $1**. Starter includes **30k credits** a month, a **commercial license** and Instant Voice Cloning.",
+   "fine": "Ends Dec 15. Renews at $6/mo. ElevenLabs' page lists no other terms; confirm eligibility at checkout."
+  },
+  {
+   "kind": "point",
+   "label": "Who should grab it",
+   "title": "Worth it if you *need a voice* this month.",
+   "body": "**Marketers & creators:** voiceovers for reels, ads and product demos, with a commercial license.\n\n**Need Professional Voice Cloning?** That starts on Creator ($22/mo), not part of this deal.\n\n**Just testing?** Cancel before month two, or it renews at $6/mo."
+  },
+  {
+   "kind": "cta",
+   "title": "Never miss an *AI deal.*",
+   "body": "Tool deals for designers and marketers,\nevery other day.",
+   "source": "Sources: elevenlabs.io/pricing (official), PricingSaaS, HowToAI"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "handle": "whatai.did",
+ "series": "AI news",
+ "story": {
+  "kicker": "Google x AI",
+  "title": "Gemini now edits *one object* at a time.",
+  "sub": "New Reel: how to try it today."
+ },
+ "reel": {
+  "theme": "light",
+  "transition": "zoom",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Nano Banana 3, Dec 8",
+    "text": "Gemini now\nedits one\n*object*\nat a time."
+   },
+   {
+    "type": "prompt",
+    "tool": "Gemini · Nano Banana 3",
+    "kicker": "Try a prompt like",
+    "text": "Erase the cup and make the background transparent"
+   },
+   {
+    "type": "compare",
+    "kicker": "Object-level edits",
+    "before": {
+     "label": "Before",
+     "text": "Re-prompt\nthe whole image"
+    },
+    "after": {
+     "label": "Nano Banana 3",
+     "text": "Select one object:\n*tweak*, *restyle*,\n*resize*, *erase*"
+    }
+   },
+   {
+    "type": "chart",
+    "kicker": "Up to, per prompt",
+    "title": "Images at *once*",
+    "bars": [
+     {
+      "label": "All users",
+      "value": "4"
+     },
+     {
+      "label": "AI Pro & Ultra",
+      "value": "10"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "title": "Try it *today*",
+    "items": [
+     "Open Gemini, go to Images",
+     "Save your brand colors as a style",
+     "@mention the style in prompts"
+    ]
+   },
+   {
+    "type": "cta",
+    "text": "Would you make _brand_ *assets* in Gemini?",
+    "button": "Follow @whatai.did"
+   }
+  ]
+ },
+ "caption": "Google Nano Banana 3: Gemini now edits images one object at a time. 🎨\n\nWhat Google shipped on Dec 8:\n\n→ Object-level editing: select one element and tweak, restyle, resize or erase it\n→ Transparent backgrounds out of the box, for stickers, icons and design assets\n→ Up to 4 images per prompt (up to 10 on Google AI Pro and Ultra)\n→ Custom styles: upload reference images or save your colors and fonts, then @mention the style in a prompt\n→ Upscaling up to 8K and editable SVG export through the Gemini API and Google Flow (per VentureBeat)\n→ Also coming to Adobe Firefly and Figma Weave, per VentureBeat\n\nTry this: open gemini.google.com/images, save your brand colors and fonts as a style, then generate 4 icon options with a transparent background and fix the weakest one with a single object edit.\n\nNote: available to Gemini users 18+, limits depend on your plan. Every output carries a SynthID watermark and C2PA Content Credentials.\n\nWould you make brand assets in Gemini? 👇\n\nSources: Google blog, VentureBeat (Dec 8, 2026)\n\n#AIdesign #NanoBanana #GoogleGemini #UXdesign #GraphicDesign"
+}

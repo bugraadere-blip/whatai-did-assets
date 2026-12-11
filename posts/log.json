@@ -150,5 +150,22 @@
   "format": "reel",
   "theme": "dark",
   "transition": "whip"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "am",
+  "title": "Google Nano Banana 3 in Gemini: object-level edits (tweak/restyle/resize/erase), transparent backgrounds, up to 4 images per prompt (10 on AI Pro/Ultra), custom @styles; 8K upscale + SVG export via API (Try this)",
+  "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/ | https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api",
+  "format": "reel",
+  "theme": "light",
+  "transition": "zoom"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "deal",
+  "title": "ElevenLabs Starter first month $1 (then $6/mo) until Dec 15",
+  "source_url": "https://elevenlabs.io/pricing | https://pricingsaas.com/news/article/elevenlabs-ended-its-black-friday-discount | https://howtoai.com/ai-black-friday-deals/",
+  "format": "deal-post+story",
+  "ends": "2026-12-15"
  }
 ]

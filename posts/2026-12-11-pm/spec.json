@@ -1,0 +1,55 @@
+{
+ "handle": "whatai.did",
+ "series": "Week in AI design & marketing",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Week in AI · Dec 5 – 11",
+   "title": "Ads for new shoppers got *44.6% cheaper.* Plus 4 more moves.",
+   "sub": "Ad costs, prototypes, AI clicks and video ads. One story per slide."
+  },
+  {
+   "kind": "stat",
+   "label": "01 · AdRoll Q4 report",
+   "value": "-44.6%",
+   "title": "lower *display prospecting CPMs* than last year (Oct 1 – Nov 29).",
+   "body": "Retargeting CPMs fell **18%**, ABM rose **17%**. And **59%** of holiday shopping is still ahead (53% a year ago)."
+  },
+  {
+   "kind": "point",
+   "label": "02 · Figma",
+   "title": "The Figma agent now *wires your prototypes.*",
+   "body": "It builds connections between frames, edits existing prototypes and creates interactive component sets.\n\nNew **motion variables** set duration, easing and delay. Motion instances can **autoplay and loop**. Codex and Cursor can edit prototypes via MCP."
+  },
+  {
+   "kind": "point",
+   "label": "03 · Google Search Console API",
+   "title": "AI Overview clicks, now *in your dashboards.*",
+   "body": "The API now returns **clicks, impressions and CTR** from AI Overviews, AI Mode and AI features in Discover, back to **May 18, 2026**.\n\nNo average position or query-level data yet."
+  },
+  {
+   "kind": "point",
+   "label": "04 · Emergent",
+   "title": "A text prompt in, a *video ad* out.",
+   "body": "Emergent's **Video Agent** offers 300+ templates and exports 720p or 1080p in vertical, square and widescreen.\n\nIts **Social Media Manager** schedules posts to Instagram, Facebook, LinkedIn, YouTube and X, with approval before anything goes live."
+  },
+  {
+   "kind": "point",
+   "label": "05 · Google Search ads",
+   "title": "Google says it is *reinventing search ads.*",
+   "body": "Google's **Nick Fox** told Fortune the plan has two phases: first improve AI Overviews and AI Mode for users, then build new ad models for AI search.\n\nHe also said AI should only show up when it truly improves a search."
+  },
+  {
+   "kind": "cta",
+   "title": "Which one *changes your week?*",
+   "body": "Save this recap.\nAI news for designers & marketers, every day.",
+   "source": "Sources: AdRoll via PPC Land (Dec 9) · Figma via Releasebot (Dec 10) · Search Engine Roundtable (Dec 8 & 9) · Analytics India Magazine (Dec 8)"
+  }
+ ],
+ "story": {
+  "kicker": "Week in AI",
+  "title": "Ads for new shoppers got *44.6% cheaper.*",
+  "sub": "AdRoll, Figma, Search Console, Emergent, Google. New recap carousel."
+ },
+ "caption": "Week in AI design & marketing: 5 moves from AdRoll, Figma, Google Search Console, Emergent and Google Ads 🗓️\n\n01 AdRoll: display prospecting CPMs are 44.6% lower than last year (Oct 1 – Nov 29). Retargeting -18%, ABM +17%. 59% of holiday shopping is still ahead.\n02 Figma: the Figma agent now builds and edits wired prototypes. New motion variables for duration, easing and delay; motion instances autoplay and loop.\n03 Search Console API: clicks, impressions and CTR from AI Overviews and AI Mode, with data back to May 18, 2026. No query-level data yet.\n04 Emergent: a Video Agent that turns a text prompt into a video ad (300+ templates, up to 1080p) and a Social Media Manager for 5 networks.\n05 Google's Nick Fox told Fortune that Google is reinventing its search ads experience for AI search.\n\nSave this recap for your Monday planning 📌\nWhich one changes your week the most? 👇\n\nSources: AdRoll via PPC Land (Dec 9, 2026) · Figma release notes via Releasebot (Dec 10, 2026) · Search Engine Roundtable (Dec 8 & 9, 2026) · Analytics India Magazine (Dec 8, 2026)\n\n#AImarketing #AIdesign #Figma #GoogleAds #digitalmarketing"
+}

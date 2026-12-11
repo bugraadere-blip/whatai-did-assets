@@ -167,5 +167,14 @@
   "source_url": "https://elevenlabs.io/pricing | https://pricingsaas.com/news/article/elevenlabs-ended-its-black-friday-discount | https://howtoai.com/ai-black-friday-deals/",
   "format": "deal-post+story",
   "ends": "2026-12-15"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "pm",
+  "title": "Week in AI recap: AdRoll prospecting CPMs -44.6%, Figma agent AI prototyping + motion variables, Search Console API gen-AI data, Emergent Video Agent + Social Media Manager, Google's Nick Fox reinventing search ads",
+  "source_url": "https://ppc.land/adroll-holiday-display-ads-for-new-shoppers-cost-44-6-less-than-in-2025/ | https://releasebot.io/updates/figma | https://seroundtable.com/google-sc-ai-api-access-42726.html | https://analyticsindiamag.com/ai-news/emergent-launches-ai-agents-to-help-smbs-create-videos-and-manage-social-media | https://www.seroundtable.com/google-reinventing-search-ads-42720.html",
+  "format": "carousel",
+  "theme": "ink",
+  "transition": "zoom"
  }
 ]

@@ -185,5 +185,14 @@
   "format": "reel",
   "theme": "light",
   "transition": "rise"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "pm",
+  "title": "Adalysis study: advertiser-written Google Ads copy beats AI Max assets on conversions (176M impressions, 1,190 accounts; headline CPI wins 36% vs 20%; AI headlines won CTR 52.1% in 1K+ impression ad groups)",
+  "source_url": "https://adalysis.com/blog/data-study-let-ai-max-write-your-ads/ | https://searchengineland.com/advertiser-created-ad-copy-outperforms-google-ai-max-assets-study-finds-504072",
+  "format": "reel",
+  "theme": "dark",
+  "transition": "mask"
  }
 ]

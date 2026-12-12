@@ -1,0 +1,69 @@
+{
+ "handle": "whatai.did",
+ "series": "Marketer's take",
+ "story": {
+  "kicker": "Marketer's take",
+  "title": "Your ad copy beats *Google's AI.*",
+  "sub": "New Reel: 176M impressions, one lesson."
+ },
+ "reel": {
+  "theme": "dark",
+  "transition": "mask",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Adalysis study, Dec 7",
+    "text": "Your ad copy\nbeats Google's\n*AI* *copy.*"
+   },
+   {
+    "type": "stat",
+    "kicker": "AI Max data, October 2026",
+    "value": "176M",
+    "label": "impressions across 1,190 Google Ads accounts"
+   },
+   {
+    "type": "chart",
+    "kicker": "Wins: headline conv. per impression",
+    "title": "Who *wins?*",
+    "bars": [
+     {
+      "label": "Your copy",
+      "value": "36%"
+     },
+     {
+      "label": "AI Max copy",
+      "value": "20%"
+     }
+    ]
+   },
+   {
+    "type": "compare",
+    "kicker": "AI headlines won CTR 52.1% (1K+ impr.)",
+    "title": "Clicks vs *sales*",
+    "before": {
+     "label": "Old habit",
+     "text": "Judge AI copy\nby clicks"
+    },
+    "after": {
+     "label": "What the data says",
+     "text": "Judge it by\n*conversions*"
+    }
+   },
+   {
+    "type": "phone",
+    "title": "Do this *today*",
+    "items": [
+     "Filter: Added by Google AI",
+     "Set text guidelines",
+     "Add term exclusions"
+    ]
+   },
+   {
+    "type": "cta",
+    "text": "Do you let *AI* write your _ads?_",
+    "button": "Follow @whatai.did"
+   }
+  ]
+ },
+ "caption": "Google Ads AI Max copy vs your own copy: a new Adalysis study says your headlines still convert better. 📊\n\nWhat Adalysis found (Oct 2026 data, 176M impressions, 15,286 ad groups, 1,190 accounts):\n\n→ Conversions per impression: your headlines won 36% of comparisons, AI Max headlines 20% (43% ties)\n→ In busier ad groups (1,000+ impressions), AI headlines won on CTR 52.1% of the time, but advertiser headlines still won more on conversions\n→ AI assets got about 12-15% of asset impressions on average, and up to 99.2% in some ad groups\n→ Some advertisers saw AI assets promoting offers they didn't have\n\nWorth knowing: it's an observational study, not a controlled test, so it doesn't prove turning text customization off would help.\n\nTry this: in Google Ads, open Assets, set the level to \"Ad\" and filter \"Added by Google AI\". Review what Google wrote, add text guidelines and term exclusions, and judge AI copy on conversions, not clicks.\n\nDo you let AI write your Google Ads copy? 👇\n\nSource: Adalysis via Search Engine Land (Dec 7-9, 2026)\n\n#AImarketing #GoogleAds #PPC #AIMax #DigitalMarketing"
+}

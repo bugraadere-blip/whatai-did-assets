@@ -1,0 +1,60 @@
+{
+ "handle": "whatai.did",
+ "series": "AI news",
+ "story": {
+  "kicker": "Adobe x Claude",
+  "title": "Adobe now edits photos *inside Claude.*",
+  "sub": "New Reel: how to try it today."
+ },
+ "reel": {
+  "theme": "light",
+  "transition": "rise",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Adobe update, Dec 10",
+    "text": "Adobe now\nedits photos\ninside *Claude.*"
+   },
+   {
+    "type": "prompt",
+    "tool": "Claude · Adobe for Claude",
+    "kicker": "Try a prompt like",
+    "text": "Add a dither effect and boost the contrast"
+   },
+   {
+    "type": "stat",
+    "kicker": "Adobe creator survey",
+    "value": "68%",
+    "label": "of creative AI users have settled for a result that missed"
+   },
+   {
+    "type": "compare",
+    "kicker": "Web + desktop, free & paid plans",
+    "title": "Chat, then *tweak*",
+    "before": {
+     "label": "Prompt only",
+     "text": "Settle for a\nresult that missed"
+    },
+    "after": {
+     "label": "Adobe in Claude",
+     "text": "Tweak tone, light,\n*Halftone*, *Pixelate*\nby hand"
+    }
+   },
+   {
+    "type": "phone",
+    "title": "Try it *today*",
+    "items": [
+     "Connect Adobe in Claude",
+     "Upload a product photo",
+     "Ask for a halftone look"
+    ]
+   },
+   {
+    "type": "cta",
+    "text": "Would you edit _photos_ in a *chat*?",
+    "button": "Follow @whatai.did"
+   }
+  ]
+ },
+ "caption": "Adobe photo editing now works inside Claude, and Photoshop tools are coming to Microsoft Copilot Cowork. 🎨\n\nWhat Adobe expanded on Dec 10:\n\n→ In Claude: adjust saturation, contrast, lighting and tone, plus Pixelate and Halftone effects\n→ In Adobe's demo, one prompt added a Dither effect, then the user fine-tuned it in a panel next to the chat\n→ Works on web and desktop, on free and paid Claude plans\n→ In Copilot Cowork: selected Photoshop, Lightroom, Premiere and Acrobat capabilities, e.g. one consistent look across product photos, resizing for each channel, cutting footage into short social clips (enterprise customers, once an admin enables the connector)\n\nWhy it matters: 68% of creative AI users say they at least sometimes settled for a result that missed what they had in mind (Adobe creator survey). Editing controls next to the chat are Adobe's answer.\n\nTry this: connect Adobe in Claude, upload a product photo and ask for a halftone poster look, then adjust it by hand.\n\nWould you edit photos in a chat instead of an app? 👇\n\nSource: The Neuron (Dec 10, 2026)\n\n#AIdesign #Adobe #Photoshop #GraphicDesign #UXdesign"
+}

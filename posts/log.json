@@ -176,5 +176,14 @@
   "format": "carousel",
   "theme": "ink",
   "transition": "zoom"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "am",
+  "title": "Adobe expands photo editing in Claude (saturation/contrast/lighting/tone, Pixelate + Halftone, free & paid plans) and brings Photoshop/Lightroom/Premiere/Acrobat to Copilot Cowork (enterprise); 68% of creative AI users settled for a miss (Adobe survey) (Try this)",
+  "source_url": "https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/",
+  "format": "reel",
+  "theme": "light",
+  "transition": "rise"
  }
 ]

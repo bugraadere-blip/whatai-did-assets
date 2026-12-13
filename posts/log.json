@@ -194,5 +194,14 @@
   "format": "reel",
   "theme": "dark",
   "transition": "mask"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "am",
+  "title": "OpenAI GPT-6.3 Astra: better visual/web design (testers preferred its sites nearly 4 in 5 of 855 prompts vs GPT-6.2), video/animation editing, native audio+video understanding, 3x usage limits; Plus/Pro/Business/Edu/Enterprise + API (Try this)",
+  "source_url": "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra | https://www.fonearena.com/blog/498663/openai-gpt-6-3-astra-features.html | https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978",
+  "format": "reel",
+  "theme": "light",
+  "transition": "whip"
  }
 ]

@@ -1,0 +1,60 @@
+{
+ "handle": "whatai.did",
+ "series": "AI news",
+ "story": {
+  "kicker": "OpenAI · GPT-6.3 Astra",
+  "title": "ChatGPT's new model got *better at design.*",
+  "sub": "New Reel: what changed + how to try it."
+ },
+ "reel": {
+  "theme": "light",
+  "transition": "whip",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "OpenAI update, Dec 11",
+    "text": "ChatGPT's new model\ngot *better*\nat _design_"
+   },
+   {
+    "type": "prompt",
+    "tool": "ChatGPT · GPT-6.3 Astra",
+    "kicker": "Try a prompt like",
+    "text": "Design a bold, responsive landing page for my bakery"
+   },
+   {
+    "type": "stat",
+    "kicker": "OpenAI's internal website test",
+    "value": "855",
+    "label": "prompts: testers preferred 6.3's sites nearly 4 in 5 times"
+   },
+   {
+    "type": "compare",
+    "kicker": "GPT-6.2 Astra vs GPT-6.3 Astra",
+    "title": "What *changed* for creatives",
+    "before": {
+     "label": "GPT-6.2 Astra",
+     "text": "Needed close\nhand-holding"
+    },
+    "after": {
+     "label": "GPT-6.3 Astra",
+     "text": "*Bolder*, responsive\nsites + video edits"
+    }
+   },
+   {
+    "type": "phone",
+    "title": "Try it *today*",
+    "items": [
+     "Plus, Pro or Business plan",
+     "Pick GPT-6.3 Astra",
+     "Prompt a landing page"
+    ]
+   },
+   {
+    "type": "cta",
+    "text": "Would you let _AI_ design your *website*?",
+    "button": "Follow @whatai.did"
+   }
+  ]
+ },
+ "caption": "ChatGPT just got a new model, and OpenAI says GPT-6.3 Astra is its best yet at visual design. 🎨\n\nWhat OpenAI shipped on Dec 11:\n\n→ Web design: more distinctive visual style, layouts that adapt from phone to desktop\n→ In OpenAI's test of 855 website prompts, internal designers and testers preferred its sites over GPT-6.2 Astra's in nearly 4 out of 5 comparisons\n→ Better at creating and editing video and animation: follows storyboards more closely, finer control over pacing\n→ Native audio + video understanding: upload a product demo or recording and ask about it\n→ 3x the usage limits of GPT-6.2 Astra on Plus, Pro and Business\n\nRolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise, and in the API.\n\nTry this: pick GPT-6.3 Astra in ChatGPT and ask for a responsive landing page in a bold editorial style. Then check it on mobile.\n\nWould you let AI design your website? 👇\n\nSource: OpenAI (Dec 11, 2026), FoneArena (Dec 12, 2026)\n\n#AIdesign #ChatGPT #OpenAI #WebDesign #UXdesign"
+}

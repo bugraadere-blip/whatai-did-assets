@@ -203,5 +203,12 @@
   "format": "reel",
   "theme": "light",
   "transition": "whip"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "pm",
+  "title": "WPP Media forecast: generative AI search ad revenue $9.8B (2026) to $22.9B (2027, ~+134%), $120B+ by 2030; ~3.5% of 2026 search; experts (Similarweb, TechRepublic): fund a test, not a shift",
+  "source_url": "https://ppc.land/ad-market-beats-forecasts-again-as-wpp-media-lifts-2026-growth-to-11/ | https://www.techrepublic.com/article/news-ai-search-ad-revenue-2027-business-budgets/",
+  "format": "carousel"
  }
 ]

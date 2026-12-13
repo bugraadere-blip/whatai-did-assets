@@ -1,0 +1,16 @@
+{
+ "handle": "whatai.did",
+ "series": "Marketer's take",
+ "slides": [
+  {"kind": "cover", "kicker": "WPP Media ad forecast", "title": "Ads inside AI answers: *$9.8B to $22.9B* next year.", "sub": "The fastest-growing slice of search. And why experts say: test before you shift budget."},
+  {"kind": "point", "label": "What happened", "title": "WPP Media *more than doubled* its AI search forecast.", "body": "On **Dec 7**, WPP Media's year-end forecast put ad revenue from **generative AI search** (ads inside AI answers) at **$9.8B in 2026**.\n\nIn June it expected **$5.2B**. By 2030 it now sees **more than $120B** (June: $101.1B)."},
+  {"kind": "stat", "label": "2026 to 2027", "value": "+134%", "title": "growth in *AI search ad revenue*, from $9.8B to $22.9B", "body": "WPP Media forecast, Dec 7, 2026."},
+  {"kind": "stat", "label": "Still tiny", "value": "3.5%", "title": "of 2026 search ad revenue goes to *ads in AI answers*", "body": "Search including AI answers: **$279.5B** in 2026, up 10.8%."},
+  {"kind": "point", "label": "Where the money is", "title": "China leads now. *The US jumps next year.*", "body": "**2026:** China $5.1B, US $3.0B.\n**2027:** US AI search ads rise to **$10.1B**.\n\nTraditional search keeps growing until it peaks at **$298.6B in 2028**, then falls to **$249.9B by 2031**."},
+  {"kind": "take", "label": "Marketer's take", "title": "A fast market is *not a profitable campaign.*", "body": "\"WPP's forecast can be right and plenty of advertisers will still lose money on it.\"\n\nHarel Amir, Similarweb, to TechRepublic."},
+  {"kind": "steps", "label": "Try this before you spend", "title": "Test AI search ads in 3 steps", "items": ["**Fund a test, not a shift:** don't move budget that already performs in search.", "Run ads in some regions, hold them in similar ones for **4-6 weeks**.", "Scale only if a new customer costs **less** than via your search campaigns."]},
+  {"kind": "cta", "source": "Sources: PPC Land (Dec 7) & TechRepublic (Dec 10, 2026), WPP Media forecast"}
+ ],
+ "story": {"kicker": "WPP Media forecast", "title": "Ads inside AI answers: *$9.8B to $22.9B.*", "sub": "What it means for your 2027 ad budget."},
+ "caption": "AI search ads are forecast to grow from $9.8B to $22.9B in one year. 📈\n\nWPP Media's year-end ad forecast (Dec 7) on generative AI search, the ads that show up inside AI answers:\n\n→ $9.8B in 2026, up from the $5.2B it predicted in June\n→ $22.9B in 2027, about +134%\n→ More than $120B by 2030\n→ Still only ~3.5% of 2026 search ad revenue ($279.5B)\n→ US AI search ads: $3.0B in 2026, $10.1B in 2027\n\nThe catch: experts told TechRepublic that a fast-growing market doesn't mean profitable campaigns. Similarweb's Harel Amir: fund a test, not a shift. Hold out comparable regions for 4-6 weeks and scale only if new customers cost less than in your existing search campaigns.\n\nSave this for your 2027 media plan. Would you put budget into ads inside AI answers next year? 👇\n\nSources: PPC Land (Dec 7, 2026), TechRepublic (Dec 10, 2026), WPP Media\n\n#AImarketing #AIsearch #PPC #SearchMarketing #DigitalAdvertising"
+}

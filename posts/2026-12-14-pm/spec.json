@@ -1,0 +1,64 @@
+{
+ "handle": "whatai.did",
+ "series": "Marketer's take",
+ "story": {
+  "kicker": "Google Ads update",
+  "title": "AI Max results, now *per feature.*",
+  "sub": "New Reel: where to find the new breakdown."
+ },
+ "reel": {
+  "theme": "dark",
+  "transition": "rise",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Google Ads, Search Insights",
+    "text": "Which AI Max\nfeature actually\n*earns* *money?*"
+   },
+   {
+    "type": "words",
+    "kicker": "Search Engine Land, Dec 11",
+    "text": "Google Ads now\nsplits the\n_Google_ _AI_ row\nby *feature.*"
+   },
+   {
+    "type": "stat",
+    "kicker": "Each feature alone + every pair",
+    "value": "6",
+    "label": "new performance breakdowns for AI Max"
+   },
+   {
+    "type": "compare",
+    "kicker": "Clicks, cost, conversions, ROAS",
+    "title": "What you *see*",
+    "before": {
+     "label": "Before",
+     "text": "One blended\nGoogle AI row"
+    },
+    "after": {
+     "label": "Now",
+     "text": "Results per\n*AI* *feature*"
+    }
+   },
+   {
+    "type": "phone",
+    "title": "Find it *today*",
+    "items": [
+     "Insights and reports",
+     "Search insights",
+     "Expand the Google AI row"
+    ]
+   },
+   {
+    "type": "words",
+    "kicker": "Not proof of incrementality",
+    "text": "New demand or\n*cannibalized* keywords?\nTest before you scale."
+   },
+   {
+    "type": "cta",
+    "text": "Which AI Max feature would you _switch_ _off?_",
+    "button": "Follow @whatai.did"
+   }
+  ]
+ },
+ "caption": "Google Ads AI Max now shows which AI feature drives your results. 📊\n\nWhat changed in Search Insights (reported Dec 11):\n\n→ The \"Google AI\" row in the Performance table now expands into per-feature breakdowns\n→ 6 views: search term matching, text customization and final URL expansion, each alone and in every pair\n→ Metrics include impressions, clicks, CTR, avg. CPC, cost, conversions, conversion rate, conversion value and conversion value/cost (ROAS)\n\nWhy it matters: you can finally check whether an AI feature is finding new demand or just cannibalizing keywords you already pay for.\n\nThe catch: this data doesn't prove incrementality. Use it to decide what to test, then run a controlled experiment before you turn features on or off.\n\nTry this: Insights and reports → Search insights → expand the Google AI row.\n\nWhich AI Max feature would you switch off first? 👇\n\nSource: Search Engine Land (Dec 11, 2026), spotted by Arpan Banerjee\n\n#GoogleAds #AIMax #PPC #AImarketing #SearchMarketing"
+}

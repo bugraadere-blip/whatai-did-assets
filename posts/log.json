@@ -219,5 +219,14 @@
   "format": "reel",
   "theme": "light",
   "transition": "zoom"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "pm",
+  "title": "Google Ads Search Insights adds AI Max per-feature breakdowns (search term matching, text customization, final URL expansion, alone and in pairs: 6 views) with clicks/cost/conversions/ROAS; not proof of incrementality (Try this)",
+  "source_url": "https://searchengineland.com/google-ads-adds-ai-feature-performance-breakdowns-to-search-insights-504222",
+  "format": "reel",
+  "theme": "dark",
+  "transition": "rise"
  }
 ]

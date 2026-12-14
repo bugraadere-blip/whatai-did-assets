@@ -1,0 +1,60 @@
+{
+ "handle": "whatai.did",
+ "series": "AI news",
+ "story": {
+  "kicker": "Figma · Try this",
+  "title": "Figma's agent can now *watch your videos.*",
+  "sub": "New Reel: how to use it."
+ },
+ "reel": {
+  "theme": "light",
+  "transition": "zoom",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Figma update · Try this",
+    "text": "Figma's agent\nnow *watches*\nyour _videos_"
+   },
+   {
+    "type": "prompt",
+    "tool": "Figma agent · menu-demo.mp4",
+    "kicker": "Attach a clip, then prompt",
+    "text": "Rebuild the slide-in menu from this video in Figma Motion"
+   },
+   {
+    "type": "stat",
+    "kicker": "Per attachment",
+    "value": "50 MB",
+    "label": "max MP4 clip the agent accepts"
+   },
+   {
+    "type": "compare",
+    "kicker": "What the agent reads",
+    "title": "Put *every* instruction in text",
+    "before": {
+     "label": "It ignores",
+     "text": "Audio, voiceover\nand music"
+    },
+    "after": {
+     "label": "It uses",
+     "text": "*Visuals* only:\nlayout + motion"
+    }
+   },
+   {
+    "type": "phone",
+    "title": "Try it *today*",
+    "items": [
+     "Record one short flow",
+     "Attach the MP4 in Figma Design",
+     "Say: exact copy or just the style"
+    ]
+   },
+   {
+    "type": "cta",
+    "text": "Which _app_ flow would you *record* first?",
+    "button": "Follow @whatai.did"
+   }
+  ]
+ },
+ "caption": "Figma's AI agent can now watch your screen recordings. 🎬\n\nWhat Figma shipped (Dec 4):\n\n→ Attach an MP4 (up to 50 MB) to a Figma agent chat in Figma Design\n→ Use it as a visual reference, or as the starting point for an animation in Figma Motion\n→ The agent reads the visuals only: no audio, so voiceover and music are ignored\n→ It can't edit the footage, place the video in your design, or see videos already on the canvas\n→ Plans: Starter, Professional, Education (not K-12), Organization and Enterprise. Attachments use AI credits.\n\nTry this: record ONE short flow (say, a menu sliding in), attach it, and tell the agent in text whether you want an exact rebuild or just the style. Add sizes, colors and timing in your prompt, since the video alone isn't enough. Check the clip for customer data before you upload it.\n\nWhich app flow would you record first? 👇\n\nSource: Figma release notes + Help Center, TutKit (Dec 7, 2026)\n\n#Figma #AIdesign #UXdesign #MotionDesign #ProductDesign"
+}

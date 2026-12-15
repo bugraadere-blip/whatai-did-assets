@@ -228,5 +228,22 @@
   "format": "reel",
   "theme": "dark",
   "transition": "rise"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "am",
+  "title": "ChatGPT merges Chat and Work: sites, slides, file edits and web actions in any conversation; Instant auto-upgrades reasoning (Medium+ for building tools); Plus/Pro/Business, Enterprise beta; ChatGPT + Codex share one usage allowance (Try this)",
+  "source_url": "https://learn.chatgpt.com/docs/whats-new/chat-and-work | https://www.digitaltrends.com/computing/chatgpt-is-combining-chat-and-work-so-you-wont-need-to-switch-tabs-anymore/",
+  "format": "reel",
+  "theme": "light",
+  "transition": "mask"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "deal",
+  "title": "Black Forest Labs FLUX 3.1 API 50% off: Video Fast $0.05/s (was $0.10) until Dec 23; Image Quality $0.015/1K img (was $0.03) until Dec 17",
+  "source_url": "https://bfl.ai/pricing | https://dataconomy.com/2026/12/11/black-forest-labs-launches-flux-31-video-tops-design-arena/",
+  "format": "deal-post+story",
+  "ends": "2026-12-23"
  }
 ]

@@ -1,0 +1,59 @@
+{
+ "handle": "whatai.did",
+ "series": "AI news",
+ "story": {
+  "kicker": "ChatGPT · Try this",
+  "title": "Chat and Work are now *one ChatGPT.*",
+  "sub": "New Reel: what changes for you."
+ },
+ "reel": {
+  "theme": "light",
+  "transition": "mask",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "ChatGPT update · Try this",
+    "text": "ChatGPT merged\n*Chat* and _Work_\ninto one tab"
+   },
+   {
+    "type": "prompt",
+    "tool": "ChatGPT · one conversation",
+    "kicker": "Ask, then build, same thread",
+    "text": "Build a one-page site for my design studio, then make 5 pitch slides"
+   },
+   {
+    "type": "compare",
+    "kicker": "Since Dec 14",
+    "title": "No more *tab* switching",
+    "before": {
+     "label": "Before",
+     "text": "Chat tab: ask\nWork tab: build"
+    },
+    "after": {
+     "label": "Now",
+     "text": "*One* chat:\nask, build, act"
+    }
+   },
+   {
+    "type": "words",
+    "kicker": "The catch",
+    "text": "Building tools need **Medium** reasoning or higher"
+   },
+   {
+    "type": "phone",
+    "title": "Watch your *usage*",
+    "items": [
+     "Instant text replies: not counted",
+     "Images + higher reasoning: counted",
+     "Codex shares the same allowance"
+    ]
+   },
+   {
+    "type": "cta",
+    "text": "Would you build a _site_ inside a *chat*?",
+    "button": "Follow @whatai.did"
+   }
+  ]
+ },
+ "caption": "ChatGPT just merged Chat and Work into one experience. 💬→🛠️\n\nWhat OpenAI shipped (Dec 14):\n\n→ Work's tools now run in any conversation: build a site, create slides, edit files, take actions on the web\n→ You start on Instant; for harder tasks ChatGPT can switch to higher reasoning on its own, or suggest it and let you decide\n→ Creating files in the cloud and acting on the web need Medium reasoning or higher (pick it from the model name in the message box)\n→ Plus, Pro and Business on web, desktop and mobile; Enterprise starts with a beta\n→ ChatGPT and Codex now share one usage allowance. Instant text replies don't count; images and higher reasoning do. Codex stays separate in the desktop app.\n\nTry this: ask a quick question about your next landing page, then in the same chat say \"build it\" and \"turn it into 5 slides\". Check Settings > Usage before a big build. Don't want automatic upgrades? Turn off Automatic Higher Intelligence in Settings > General.\n\nWould you build a site inside a chat? 👇\n\nSource: ChatGPT release notes, Digital Trends (Dec 14, 2026)\n\n#ChatGPT #AIdesign #UXdesign #WebDesign #AItools"
+}

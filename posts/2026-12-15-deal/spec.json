@@ -1,0 +1,51 @@
+{
+ "handle": "whatai.did",
+ "series": "Deal alert",
+ "story": {
+  "kind": "deal",
+  "label": "Deal alert",
+  "ends": "Dec 23",
+  "product": "FLUX 3.1 Video Fast (API)",
+  "discount": "-50%",
+  "price": "$0.05/s",
+  "was": "$0.10/s",
+  "body": "AI video from images, clips + audio.\n**Half price** per output second.",
+  "fine": "Pay-as-you-go API price on bfl.ai. Check terms before you buy."
+ },
+ "slides": [
+  {
+   "kind": "deal",
+   "label": "Deal of the day",
+   "ends": "Dec 23",
+   "product": "FLUX 3.1 Video Fast (API)",
+   "discount": "-50%",
+   "price": "$0.05/s",
+   "was": "$0.10/s",
+   "body": "Black Forest Labs' new **reference-to-video** model: short clips with **synced sound** from up to **8 inputs** (images, video, audio).",
+   "fine": "HD text/image-to-video, pay-as-you-go. Intro discount Dec 9-23, 2026. Video Quality is 50% off too."
+  },
+  {
+   "kind": "deal",
+   "label": "Ends sooner",
+   "ends": "Dec 17",
+   "product": "FLUX 3.1 Image Quality (API)",
+   "discount": "-50%",
+   "price": "$0.015",
+   "was": "$0.03",
+   "body": "Per **1K image**. FLUX 3.1 Image Fast is also **50% off** until Dec 17.",
+   "fine": "Pay-as-you-go API pricing on bfl.ai. The page states no other terms; confirm before you buy."
+  },
+  {
+   "kind": "point",
+   "label": "Who should grab it",
+   "title": "Worth it if you *generate at volume.*",
+   "body": "**Marketers & studios:** ad visuals and short video in bulk, through the API or an automation.\n\n**Tool builders:** test FLUX 3.1 at half the cost before list prices return.\n\n**Skip it** if you don't use an API: this is pay-per-use, not an app plan."
+  },
+  {
+   "kind": "cta",
+   "title": "Never miss an *AI deal.*",
+   "body": "Tool deals for designers and marketers,\nevery other day.",
+   "source": "Sources: bfl.ai/pricing (official), Dataconomy (Dec 11, 2026)"
+  }
+ ]
+}

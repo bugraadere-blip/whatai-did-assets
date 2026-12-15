@@ -1,0 +1,64 @@
+{
+ "handle": "whatai.did",
+ "series": "Marketer's take",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Profound study · AI search",
+   "title": "Google's AI cites YouTube videos with *under 10K views.*",
+   "sub": "About 7 in 10 of them. Small channels can win AI search."
+  },
+  {
+   "kind": "point",
+   "label": "What happened",
+   "title": "YouTube is the *#1 cited domain* in Google's AI answers.",
+   "body": "Profound tracked US English prompts across **six AI engines** (Aug to Oct 2026).\n\nYouTube appears in **37.2%** of AI Overviews that cite sources and **27.4%** of AI Mode answers. In ChatGPT: **0.13%**."
+  },
+  {
+   "kind": "stat",
+   "label": "Views don't decide",
+   "value": "69.3%",
+   "title": "of long-form videos cited by Google's AI had *under 10,000 views*",
+   "body": "**37.6%** had under 1,000 views. Only **8.8%** had 100K+. ChatGPT is the opposite: **43.1%** of its cited videos had 100K+."
+  },
+  {
+   "kind": "stat",
+   "label": "Not your channel",
+   "value": "74.2%",
+   "title": "of AI Overviews video citations go to *creators, reviewers and publishers*",
+   "body": "Creators **43.2%**, review channels **22.4%**, publishers **8.6%**. Brand-owned channels: **25.6%**."
+  },
+  {
+   "kind": "point",
+   "label": "Titles that get cited",
+   "title": "List and best/top titles punch *2x above their weight.*",
+   "body": "Lift vs. their share of cited videos (AI Overviews + AI Mode):\n**Ranked lists 2.49x** · **Superlatives 2.11x** · **Year in title 1.76x** · **Comparisons 1.71x** · How-tos 1.02x.\n\nProfound: associations, not proof of cause."
+  },
+  {
+   "kind": "take",
+   "label": "Marketer's take",
+   "title": "Views are not AI visibility. *Clear answers are.*",
+   "body": "A small video that answers a buying question can get cited fast: median **7.8 days** in AI Mode, **15.2 days** in AI Overviews.\n\nAnd your brand can show up through other people's channels."
+  },
+  {
+   "kind": "steps",
+   "label": "Try this",
+   "title": "Get your brand into the videos AI cites",
+   "items": [
+    "List **5 questions** buyers ask about your category and check which videos Google's AI cites for them.",
+    "Put the question in the title: **'X vs Y'**, **'Best ... 2027'**, a ranked list.",
+    "Seed **creators and review channels**, then check citations **30 days** after publishing."
+   ]
+  },
+  {
+   "kind": "cta",
+   "source": "Sources: Profound (Nov 24) & Search Engine Land (Dec 14, 2026)"
+  }
+ ],
+ "story": {
+  "kicker": "Profound study",
+  "title": "Google's AI cites *small* YouTube videos.",
+  "sub": "About 70% have under 10K views. What it means for you."
+ },
+ "caption": "Google's AI Overviews cite YouTube more than any other site, and most of those videos are small. 🎥\n\nProfound's study of US AI answers (Aug to Oct 2026), covered by Search Engine Land on Dec 14:\n\n→ YouTube is the #1 cited domain in AI Overviews (37.2% of answers with sources) and AI Mode (27.4%)\n→ 69.3% of cited long-form videos had under 10,000 views; only 8.8% had 100K+\n→ ~3 in 4 YouTube citations go to creators, reviewers and publishers, not brand channels\n→ Ranked-list titles get 2.49x their share of citations, 'best/top' titles 2.11x\n→ Median time to first citation: 7.8 days in AI Mode\n\nTakeaway for marketers: you don't need a big channel to show up in AI search. You need a video that clearly answers a buying question, plus creators and reviewers who talk about you.\n\nSave this for your 2027 video plan. Which question in your category would you make a video for first? 👇\n\nSources: Profound (Nov 24, 2026), Search Engine Land (Dec 14, 2026)\n\n#AImarketing #AIsearch #YouTubeMarketing #VideoMarketing #GEO"
+}

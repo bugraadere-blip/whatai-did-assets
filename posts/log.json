@@ -252,5 +252,12 @@
   "title": "Human or AI? series launch carousel: 5 tells that a UI was made by AI (spacing, 3 identical cards, generic copy, too-clean data, happy path only); Test #01 announced for Thursday 18:00",
   "source_url": "original",
   "format": "carousel+story"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "pm",
+  "title": "Profound study: YouTube is the #1 cited domain in Google AI Overviews (37.2%) and AI Mode (27.4%); 69.3% of cited long-form videos had under 10K views; 74.2% of AIO video citations go to creators/reviewers/publishers; list/superlative titles 2.49x/2.11x lift; median first citation 7.8 days in AI Mode",
+  "source_url": "https://www.tryprofound.com/blog/youtube-is-the-most-cited-domain-in-google-ai-overviews-and-ai-mode | https://searchengineland.com/youtube-videos-cited-google-ai-views-report-504290",
+  "format": "carousel"
  }
 ]

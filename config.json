@@ -1,3 +1,9 @@
 {
-  "mode": "auto"
+  "mode": "auto",
+  "series": {
+    "name": "Human or AI? blind test",
+    "note": "On these dates the pm run does NOT make or schedule anything: the 18:00 slot belongs to the series (scheduled by the series thread). See PLAYBOOK 'Series days'.",
+    "pm_skip_dates": ["2026-12-16", "2026-12-17", "2026-12-18"],
+    "friday_recap_moves_to": "saturday pm 18:00 when Friday is a series day"
+  }
 }

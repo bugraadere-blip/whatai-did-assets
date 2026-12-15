@@ -40,6 +40,14 @@ The owner wants posts that look different from each other and feel more animated
 - Sample frames of every motion scene when checking the render (section 3).
 - Hashtags: Instagram allows at most 5 per post. Use 3-5 (overrides the 8-10 below).
 
+## Series days: "Human or AI?" (owner request, 2026-12-15)
+The account runs a weekly blind-test series (one UI by a designer, one by an AI tool, viewers guess A or B; answer the next day).
+It is produced and scheduled outside the daily runs.
+- **pm run:** read `config.json` → `series.pm_skip_dates`. If today is listed, make and schedule nothing for pm (no reel, no story, no LinkedIn) and end the report with "pm skipped: series day".
+- **Friday recap:** if Friday is a series day, make the recap in Saturday's pm run instead (18:00 Saturday).
+- **am run and deals:** unchanged.
+- Never reuse or reveal a series answer in a news post.
+
 ## Deals pillar (every am run)
 Besides the main post, the **am** run also looks for ONE live deal on a tool designers/marketers use
 (Adobe, Figma, Canva, Framer, Webflow, Midjourney, Runway, ElevenLabs, Notion, Jasper, Semrush, Buffer, Later, CapCut, Envato, Creative Market, UI kits, courses).

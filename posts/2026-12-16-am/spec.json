@@ -1,0 +1,51 @@
+{
+ "handle": "whatai.did",
+ "series": "AI news",
+ "story": {
+  "kicker": "Kling · AI video",
+  "title": "AI video now runs *45 seconds* in one take",
+  "sub": "New Reel: draft cheap, finish in 1080p."
+ },
+ "reel": {
+  "theme": "light",
+  "transition": "whip",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Kling 4.5 Preview",
+    "text": "AI video now\nruns *45* _seconds_\nin one take"
+   },
+   {
+    "type": "prompt",
+    "tool": "Kling 4.5 Preview · text to video",
+    "kicker": "Direct the shot order",
+    "text": "40s sneaker ad: slow push-in on the shoe, cut to a runner at sunset, end on the logo"
+   },
+   {
+    "type": "words",
+    "kicker": "New Draft Mode · lower cost",
+    "text": "Test in **480p**\nfinish the keepers\nin *1080p*"
+   },
+   {
+    "type": "phone",
+    "title": "What *improved*",
+    "items": [
+     "Camera moves + shot order",
+     "Lip sync, accents, dialects",
+     "Music + SFX that follow the scene"
+    ]
+   },
+   {
+    "type": "words",
+    "kicker": "Who gets it",
+    "text": "Early access for *subscribers* _worldwide_"
+   },
+   {
+    "type": "cta",
+    "text": "Would you cut a *45-second* ad from _one_ prompt?",
+    "button": "Follow @whatai.did"
+   }
+  ]
+ },
+ "caption": "Kling 4.5 Preview makes AI video up to 45 seconds long in a single pass. 🎬\n\nWhat Kling (Kuaishou) shipped this week:\n\n→ Videos from 3 to 45 seconds, in six aspect ratios, from text or an image\n→ Draft Mode: test ideas as lower-cost 480p previews, then make only the shots you pick in 1080p\n→ Better camera movement, action and acting (facial expressions, dialogue pauses, body language)\n→ Prompts can set shot order, perspective changes and pacing\n→ Audio: multilingual dialogue, lip sync, regional accents and dialects, music and sound effects that develop with the scene\n→ Early access for subscribers worldwide, on Kling's website and via MCP; API for enterprise customers and developers\n\nTry this: write your next ad as a shot list (shot 1, shot 2, shot 3) in one prompt, run it in Draft Mode first, and only render the winner in 1080p.\n\nWould you cut a 45-second ad from one prompt? 👇\n\nSource: TechNode (Dec 15, 2026)\n\n#KlingAI #AIvideo #AIdesign #MotionDesign #AImarketing"
+}

@@ -1,5 +1,11 @@
 # whatai.did — daily production playbook
 
+> **PAUSED (owner decision, 2026-12-16).** The daily am/pm news runs are switched off. Data from 5-16 Dec:
+> ~45 posts, 0 saves, 0 shares, 0 comments, Reels reach ~10, average watch 1-2 s. News rewrites compete with
+> large AI news accounts and give no reason to share. The account now runs only the "Human or AI?" series
+> (3 original Reels a week). If a daily run fires anyway, make and schedule nothing and report "paused".
+> The rules below are kept for reference only.
+
 Every scheduled run follows this file. Account: Instagram **@whatai.did** (English).
 Promise: *AI news that matters to designers and marketers*, every morning and evening.
 

@@ -1,7 +1,7 @@
-# usage: test_reel.py A.png B.png out.mp4 episode brief
+# usage: test_reel.py A.png B.png out.mp4 episode brief [answer_when, default 'in 2 days']
 import sys, os, subprocess, random, tempfile
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-A,Bp,OUT,EP,BRIEF=sys.argv[1:6]
+A,Bp,OUT,EP,BRIEF=sys.argv[1:6]; WHEN=sys.argv[6] if len(sys.argv)>6 else 'in 2 days'
 W,H=1080,1920; FPS=30; T=15
 F='/usr/share/fonts/opentype/inter/'
 fb=lambda s: ImageFont.truetype(F+'InterDisplay-Bold.otf',s)
@@ -23,36 +23,26 @@ def ease(t): t=max(0,min(1,t)); return 1-(1-t)**3
 def ct(d,y,s,f,fill,x=None):
     w=d.textlength(s,font=f); d.text(((W-w)/2 if x is None else x,y),s,font=f,fill=fill)
 tmp=tempfile.mkdtemp()
+T=10
 for n in range(FPS*T):
     t=n/FPS; im=bg.copy(); d=ImageDraw.Draw(im)
-    d.text((70,90),'@whatai.did',font=mono(30),fill=DIM); s=f'HUMAN OR AI? #{EP}'; d.text((W-70-d.textlength(s,font=mono(30)),90),s,font=mono(30),fill=DIM)
-    d.rectangle((70,145,W-70,151),fill=(40,40,46)); d.rectangle((70,145,70+(W-140)*t/T,151),fill=RED)
-    if t<2.4:
-        a=ease(t/0.4); y=640+(1-a)*60
-        ct(d,y-110,'■ ONE OF THESE IS AI',mono(34),RED)
-        ct(d,y,'Human',fb(190),INK); ct(d,y+210,'or AI?',fb(190),RED if t>0.5 else INK)
-        if t>1.0: ct(d,y+470,'Same brief. One designer. One AI.',fm(40),DIM)
-    elif t<11.4:
-        lt=t-2.4
-        ct(d,215,'Brief: '+BRIEF,fm(36),INK)
-        for c,lab,x0,dl,col in ((cA,'A',70,0,RED),(cB,'B',570,0.2,TEAL)):
-            a=ease((lt-dl)/0.5); y=int(290+(1-a)*250)
-            if a>0:
-                z=1+0.04*max(0,min(1,(lt-1)/7)); cz=c.resize((int(c.width*z),int(c.height*z)))
-                cz=cz.crop(((cz.width-c.width)//2,(cz.height-c.height)//2,(cz.width-c.width)//2+c.width,(cz.height-c.height)//2+c.height))
-                im.paste(cz,(x0,y),cz)
-                ly=y+c.height+24; d.rounded_rectangle((x0+175,ly,x0+265,ly+90),22,fill=col)
-                ct(d,ly+4,lab,fb(70),BG,x=x0+220-d.textlength(lab,font=fb(70))/2)
-        if lt>2.0:
-            sec=max(1,6-int(lt-2.0)); ct(d,1520,f'Decide in {sec}…',fb(60),INK)
-            ct(d,1600,'Spacing. Copy. Data. Edge cases.',fm(36),DIM)
+    d.text((70,80),'@whatai.did',font=mono(28),fill=DIM); s=f'HUMAN OR AI? #{EP}'; d.text((W-70-d.textlength(s,font=mono(28)),80),s,font=mono(28),fill=DIM)
+    d.rectangle((70,128,W-70,133),fill=(40,40,46)); d.rectangle((70,128,70+(W-140)*t/T,133),fill=RED)
+    # question always on screen from frame 1
+    ct(d,165,'Which one is AI?',fb(92),INK)
+    ct(d,275,'Brief: '+BRIEF,fm(34),DIM)
+    for c,lab,x0,col in ((cA,'A',70,RED),(cB,'B',570,TEAL)):
+        z=1+0.05*min(1,t/8); cz=c.resize((int(c.width*z),int(c.height*z)))
+        cz=cz.crop(((cz.width-c.width)//2,(cz.height-c.height)//2,(cz.width-c.width)//2+c.width,(cz.height-c.height)//2+c.height))
+        y=345; im.paste(cz,(x0,y),cz)
+        ly=y+c.height+22; d.rounded_rectangle((x0+175,ly,x0+265,ly+90),22,fill=col)
+        ct(d,ly+4,lab,fb(70),BG,x=x0+220-d.textlength(lab,font=fb(70))/2)
+    yb=345+max(cA.height,cB.height)+140
+    if t<6.5:
+        ct(d,yb,'One designer. One AI. Same brief.',fm(40),INK)
+        if t>2.5: ct(d,yb+62,'Comment A or B',fb(52),RED)
     else:
-        lt=t-11.4
-        ct(d,560,'Comment',fb(120),INK)
-        d.rounded_rectangle((300,720,480,900),40,fill=RED); ct(d,735,'A',fb(140),BG,x=390-d.textlength('A',font=fb(140))/2)
-        ct(d,770,'or',fb(70),DIM)
-        d.rounded_rectangle((600,720,780,900),40,fill=TEAL); ct(d,735,'B',fb(140),BG,x=690-d.textlength('B',font=fb(140))/2)
-        ct(d,1010,'Answer tomorrow, 18:00',fm(46),INK)
-        if lt>1.2: ct(d,1150,'Send this to a designer',fm(42),DIM); ct(d,1210,'who thinks they can tell.',fm(42),DIM)
+        ct(d,yb,'Comment A or B · answer '+WHEN,fm(40),INK)
+        ct(d,yb+62,'Send to a designer who can tell',fb(48),RED)
     im.save(f'{tmp}/{n:04d}.jpg',quality=90)
 subprocess.run(['ffmpeg','-v','error','-y','-framerate','30','-i',f'{tmp}/%04d.jpg','-f','lavfi','-i','anullsrc=r=44100:cl=stereo','-shortest','-c:v','libx264','-pix_fmt','yuv420p','-crf','20','-c:a','aac','-movflags','+faststart',OUT],check=True)
